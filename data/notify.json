@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Hold20:POONAWALLA:up@2026-11-23",
-   "ts": 1795406210,
-   "title": "NSE Picks: POONAWALLA (Hold20 list): the paper trade is up 4.0% at 09:25.",
-   "text": "NSE Picks - POONAWALLA (Hold20 list): the paper trade is up 4.0% at 09:25."
-  },
-  {
    "id": "move:Hold20:CEMPRO:up@2026-11-23",
    "ts": 1795406210,
    "title": "NSE Picks: CEMPRO (Hold20 list): the paper trade is up 4.2% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796031654,
    "title": "NSE Picks: LICHSGFIN (Swing list): the paper trade is down 3.0% at 15:10.",
    "text": "NSE Picks - LICHSGFIN (Swing list): the paper trade is down 3.0% at 15:10."
+  },
+  {
+   "id": "result@2026-11-30",
+   "ts": 1796034399,
+   "title": "NSE Picks: today's intraday paper result: +Rs 239 on 1 trades after charges.",
+   "text": "Best ENRIN +Rs 239, worst ENRIN +Rs 239.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
   }
  ]
 }
