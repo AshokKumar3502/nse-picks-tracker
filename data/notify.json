@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Hold20:ANGELONE:down@2026-11-23",
-   "ts": 1795406210,
-   "title": "NSE Picks: ANGELONE (Hold20 list): the paper trade is down 4.1% at 09:25.",
-   "text": "NSE Picks - ANGELONE (Hold20 list): the paper trade is down 4.1% at 09:25."
-  },
-  {
    "id": "move:Hold20:KALYANKJIL:down@2026-11-23",
    "ts": 1795406210,
    "title": "NSE Picks: KALYANKJIL (Hold20 list): the paper trade is down 3.0% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796010981,
    "title": "NSE Picks: ABDL (Swing list): the paper trade is up 4.1% at 09:25.",
    "text": "NSE Picks - ABDL (Swing list): the paper trade is up 4.1% at 09:25."
+  },
+  {
+   "id": "move:Swing:KALYANKJIL:up@2026-11-30",
+   "ts": 1796012750,
+   "title": "NSE Picks: KALYANKJIL (Swing list): the paper trade is up 3.2% at 09:55.",
+   "text": "NSE Picks - KALYANKJIL (Swing list): the paper trade is up 3.2% at 09:55."
   }
  ]
 }
