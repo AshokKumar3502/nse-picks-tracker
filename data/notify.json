@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Hold20:CEMPRO:up@2026-11-23",
-   "ts": 1795406210,
-   "title": "NSE Picks: CEMPRO (Hold20 list): the paper trade is up 4.2% at 09:25.",
-   "text": "NSE Picks - CEMPRO (Hold20 list): the paper trade is up 4.2% at 09:25."
-  },
-  {
    "id": "move:Swing:AETHER:down@2026-11-23",
    "ts": 1795406210,
    "title": "NSE Picks: AETHER (Swing list): the paper trade is down 4.7% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796034399,
    "title": "NSE Picks: today's intraday paper result: +Rs 239 on 1 trades after charges.",
    "text": "Best ENRIN +Rs 239, worst ENRIN +Rs 239.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
+  },
+  {
+   "id": "evening@2026-11-30",
+   "ts": 1796046336,
+   "title": "NSE Picks: lists for tomorrow (made 07:15 PM)",
+   "text": "Swing desk rule (10 days): LODHA, OBEROIRLTY\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-01: NIFTY weekly option expiry."
   }
  ]
 }
