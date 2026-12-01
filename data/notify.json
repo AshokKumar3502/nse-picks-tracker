@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Hold20:SUNTV:down@2026-11-23",
-   "ts": 1795427765,
-   "title": "NSE Picks: SUNTV (Hold20 list): the paper trade is down 3.5% at 15:25.",
-   "text": "NSE Picks - SUNTV (Hold20 list): the paper trade is down 3.5% at 15:25."
-  },
-  {
    "id": "result@2026-11-23",
    "ts": 1795429615,
    "title": "NSE Picks: today's intraday paper result: +Rs 2,414 on 10 trades after charges.",
@@ -179,6 +173,12 @@
    "ts": 1796113544,
    "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.4% at 13:55.",
    "text": "NSE Picks - HDFCAMC (Swing list): the paper trade is down 3.4% at 13:55."
+  },
+  {
+   "id": "result@2026-12-01",
+   "ts": 1796120802,
+   "title": "NSE Picks: today's intraday paper result: +Rs 2,376 on 1 trades after charges.",
+   "text": "Best PHOENIXLTD +Rs 2,376, worst PHOENIXLTD +Rs 2,376.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
   }
  ]
 }
