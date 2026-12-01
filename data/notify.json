@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:HYUNDAI:down@2026-11-23",
-   "ts": 1795425066,
-   "title": "NSE Picks: HYUNDAI (Swing list): the paper trade is down 3.3% at 14:40.",
-   "text": "NSE Picks - HYUNDAI (Swing list): the paper trade is down 3.3% at 14:40."
-  },
-  {
    "id": "move:Hold20:SUNTV:down@2026-11-23",
    "ts": 1795427765,
    "title": "NSE Picks: SUNTV (Hold20 list): the paper trade is down 3.5% at 15:25.",
@@ -179,6 +173,12 @@
    "ts": 1796097385,
    "title": "NSE Picks: OBEROIRLTY (Swing list): the paper trade is up 3.5% at 09:25.",
    "text": "NSE Picks - OBEROIRLTY (Swing list): the paper trade is up 3.5% at 09:25."
+  },
+  {
+   "id": "move:Swing:HDFCAMC:down@2026-12-01",
+   "ts": 1796113544,
+   "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.4% at 13:55.",
+   "text": "NSE Picks - HDFCAMC (Swing list): the paper trade is down 3.4% at 13:55."
   }
  ]
 }
