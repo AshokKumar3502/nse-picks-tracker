@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:LICHSGFIN:down@2026-11-26",
-   "ts": 1795681542,
-   "title": "NSE Picks: LICHSGFIN (Swing list): the paper trade is down 3.1% at 13:55.",
-   "text": "NSE Picks - LICHSGFIN (Swing list): the paper trade is down 3.1% at 13:55."
-  },
-  {
    "id": "result@2026-11-26",
    "ts": 1795688807,
    "title": "NSE Picks: today's intraday paper result: +Rs 1,488 on 1 trades after charges.",
@@ -179,6 +173,12 @@
    "ts": 1796183781,
    "title": "NSE Picks: OBEROIRLTY (Swing list): the paper trade is up 3.9% at 09:25.",
    "text": "NSE Picks - OBEROIRLTY (Swing list): the paper trade is up 3.9% at 09:25."
+  },
+  {
+   "id": "move:Swing:LODHA:down@2026-12-02",
+   "ts": 1796184658,
+   "title": "NSE Picks: LODHA (Swing list): the paper trade is down 3.4% at 09:40.",
+   "text": "NSE Picks - LODHA (Swing list): the paper trade is down 3.4% at 09:40."
   }
  ]
 }
