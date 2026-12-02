@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "fade@2026-11-27",
-   "ts": 1795751772,
-   "title": "NSE Picks: gap-up fade: 0 stock(s) opened 3%+ higher: none. Paper shorts, bought",
-   "text": "NSE Picks - gap-up fade: 0 stock(s) opened 3%+ higher: none. Paper shorts, bought back at 3:15 PM."
-  },
-  {
    "id": "move:Swing:LICHSGFIN:down@2026-11-27",
    "ts": 1795757148,
    "title": "NSE Picks: LICHSGFIN (Swing list): the paper trade is down 3.2% at 10:55.",
@@ -179,6 +173,12 @@
    "ts": 1796207204,
    "title": "NSE Picks: today's intraday paper result: -Rs 255 on 1 trades after charges.",
    "text": "Best APLAPOLLO -Rs 255, worst APLAPOLLO -Rs 255.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
+  },
+  {
+   "id": "evening@2026-12-02",
+   "ts": 1796219116,
+   "title": "NSE Picks: lists for tomorrow (made 07:15 PM)",
+   "text": "Swing desk rule (10 days): ABDL, LODHA, ITC, GODREJCP, OBEROIRLTY\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-04: RBI interest-rate decision (about 10 AM)."
   }
  ]
 }
