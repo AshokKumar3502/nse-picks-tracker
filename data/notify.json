@@ -1,42 +1,6 @@
 {
  "messages": [
   {
-   "id": "evening@2026-11-23",
-   "ts": 1795441927,
-   "title": "NSE Picks: lists for tomorrow (made 07:22 PM)",
-   "text": "Swing 5-10 days: IREDA, KALYANKJIL, LICHSGFIN, ABCAPITAL, HDFCAMC\n20-day hold: KALYANKJIL, LGEINDIA, COFORGE, HONASA, VIJAYA, PERSISTENT, DIVISLAB, MANKIND, CEMPRO, LICHSGFIN\nResults jump: none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
-  },
-  {
-   "id": "fade@2026-11-25",
-   "ts": 1795578980,
-   "title": "NSE Picks: gap-up fade: 5 stock(s) opened 3%+ higher: POLICYBZR, MFSL, LTF, INFY",
-   "text": "NSE Picks - gap-up fade: 5 stock(s) opened 3%+ higher: POLICYBZR, MFSL, LTF, INFY, LAURUSLABS. Paper shorts, bought back at 3:15 PM."
-  },
-  {
-   "id": "result@2026-11-25",
-   "ts": 1795602397,
-   "title": "NSE Picks: today's intraday paper result: +Rs 3,060 on 5 trades after charges.",
-   "text": "Best MFSL +Rs 1,962, worst LAURUSLABS -Rs 1,469.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
-  },
-  {
-   "id": "evening@2026-11-25",
-   "ts": 1795614376,
-   "title": "NSE Picks: lists for tomorrow (made 07:16 PM)",
-   "text": "Swing desk rule (10 days): KALYANKJIL, UNITDSPR, ABDL, ITC, HINDUNILVR\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-01: NIFTY weekly option expiry."
-  },
-  {
-   "id": "fade@2026-11-26",
-   "ts": 1795665374,
-   "title": "NSE Picks: gap-up fade: 1 stock(s) opened 3%+ higher: ENRIN. Paper shorts, bough",
-   "text": "NSE Picks - gap-up fade: 1 stock(s) opened 3%+ higher: ENRIN. Paper shorts, bought back at 3:15 PM."
-  },
-  {
-   "id": "move:Swing:IREDA:down@2026-11-26",
-   "ts": 1795665374,
-   "title": "NSE Picks: IREDA (Swing list): the paper trade is down 5.0% at 09:25.",
-   "text": "NSE Picks - IREDA (Swing list): the paper trade is down 5.0% at 09:25."
-  },
-  {
    "id": "move:Swing:LICHSGFIN:down@2026-11-26",
    "ts": 1795681542,
    "title": "NSE Picks: LICHSGFIN (Swing list): the paper trade is down 3.1% at 13:55.",
@@ -179,6 +143,42 @@
    "ts": 1796132739,
    "title": "NSE Picks: lists for tomorrow (made 07:15 PM)",
    "text": "Swing desk rule (10 days): LODHA, SOBHA\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-04: RBI interest-rate decision (about 10 AM)."
+  },
+  {
+   "id": "fade@2026-12-02",
+   "ts": 1796183781,
+   "title": "NSE Picks: gap-up fade: 1 stock(s) opened 3%+ higher: APLAPOLLO. Paper shorts, b",
+   "text": "NSE Picks - gap-up fade: 1 stock(s) opened 3%+ higher: APLAPOLLO. Paper shorts, bought back at 3:15 PM."
+  },
+  {
+   "id": "move:Swing:IREDA:down@2026-12-02",
+   "ts": 1796183781,
+   "title": "NSE Picks: IREDA (Swing list): the paper trade is down 3.5% at 09:25.",
+   "text": "NSE Picks - IREDA (Swing list): the paper trade is down 3.5% at 09:25."
+  },
+  {
+   "id": "move:Swing:HDFCAMC:down@2026-12-02",
+   "ts": 1796183781,
+   "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.4% at 09:25.",
+   "text": "NSE Picks - HDFCAMC (Swing list): the paper trade is down 3.4% at 09:25."
+  },
+  {
+   "id": "move:Swing:KALYANKJIL:up@2026-12-02",
+   "ts": 1796183781,
+   "title": "NSE Picks: KALYANKJIL (Swing list): the paper trade is up 7.5% at 09:25.",
+   "text": "NSE Picks - KALYANKJIL (Swing list): the paper trade is up 7.5% at 09:25."
+  },
+  {
+   "id": "move:Swing:ABDL:up@2026-12-02",
+   "ts": 1796183781,
+   "title": "NSE Picks: ABDL (Swing list): the paper trade is up 5.4% at 09:25.",
+   "text": "NSE Picks - ABDL (Swing list): the paper trade is up 5.4% at 09:25."
+  },
+  {
+   "id": "move:Swing:OBEROIRLTY:up@2026-12-02",
+   "ts": 1796183781,
+   "title": "NSE Picks: OBEROIRLTY (Swing list): the paper trade is up 3.9% at 09:25.",
+   "text": "NSE Picks - OBEROIRLTY (Swing list): the paper trade is up 3.9% at 09:25."
   }
  ]
 }
