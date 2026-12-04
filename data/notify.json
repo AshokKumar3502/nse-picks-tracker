@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "fade@2026-12-02",
-   "ts": 1796183781,
-   "title": "NSE Picks: gap-up fade: 1 stock(s) opened 3%+ higher: APLAPOLLO. Paper shorts, b",
-   "text": "NSE Picks - gap-up fade: 1 stock(s) opened 3%+ higher: APLAPOLLO. Paper shorts, bought back at 3:15 PM."
-  },
-  {
    "id": "move:Swing:IREDA:down@2026-12-02",
    "ts": 1796183781,
    "title": "NSE Picks: IREDA (Swing list): the paper trade is down 3.5% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796356578,
    "title": "NSE Picks: LODHA (Swing list): the paper trade is down 3.3% at 09:25.",
    "text": "NSE Picks - LODHA (Swing list): the paper trade is down 3.3% at 09:25."
+  },
+  {
+   "id": "move:Swing:IREDA:down@2026-12-04",
+   "ts": 1796357463,
+   "title": "NSE Picks: IREDA (Swing list): the paper trade is down 4.0% at 09:40.",
+   "text": "NSE Picks - IREDA (Swing list): the paper trade is down 4.0% at 09:40."
   }
  ]
 }
