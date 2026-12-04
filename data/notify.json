@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:HDFCAMC:down@2026-12-02",
-   "ts": 1796183781,
-   "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.4% at 09:25.",
-   "text": "NSE Picks - HDFCAMC (Swing list): the paper trade is down 3.4% at 09:25."
-  },
-  {
    "id": "move:Swing:KALYANKJIL:up@2026-12-02",
    "ts": 1796183781,
    "title": "NSE Picks: KALYANKJIL (Swing list): the paper trade is up 7.5% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796358349,
    "title": "NSE Picks: ITC (Swing list): the paper trade is down 3.1% at 09:55.",
    "text": "NSE Picks - ITC (Swing list): the paper trade is down 3.1% at 09:55."
+  },
+  {
+   "id": "move:Swing:HDFCAMC:down@2026-12-04",
+   "ts": 1796362857,
+   "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.1% at 11:10.",
+   "text": "NSE Picks - HDFCAMC (Swing list): the paper trade is down 3.1% at 11:10."
   }
  ]
 }
