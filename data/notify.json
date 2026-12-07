@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:LICHSGFIN:down@2026-12-03",
-   "ts": 1796270192,
-   "title": "NSE Picks: LICHSGFIN (Swing list): the paper trade is down 3.3% at 09:25.",
-   "text": "NSE Picks - LICHSGFIN (Swing list): the paper trade is down 3.3% at 09:25."
-  },
-  {
    "id": "move:Swing:HDFCAMC:down@2026-12-03",
    "ts": 1796270192,
    "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.1% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796615778,
    "title": "NSE Picks: LODHA (Swing list): the paper trade is down 4.4% at 09:25.",
    "text": "NSE Picks - LODHA (Swing list): the paper trade is down 4.4% at 09:25."
+  },
+  {
+   "id": "move:Swing:HDFCAMC:down@2026-12-07",
+   "ts": 1796618460,
+   "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.1% at 10:10.",
+   "text": "NSE Picks - HDFCAMC (Swing list): the paper trade is down 3.1% at 10:10."
   }
  ]
 }
