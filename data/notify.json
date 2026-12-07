@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:KALYANKJIL:up@2026-12-03",
-   "ts": 1796270192,
-   "title": "NSE Picks: KALYANKJIL (Swing list): the paper trade is up 8.8% at 09:25.",
-   "text": "NSE Picks - KALYANKJIL (Swing list): the paper trade is up 8.8% at 09:25."
-  },
-  {
    "id": "move:Swing:ABDL:up@2026-12-03",
    "ts": 1796270192,
    "title": "NSE Picks: ABDL (Swing list): the paper trade is up 8.3% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796624749,
    "title": "NSE Picks: ABCAPITAL (Swing list): the paper trade is down 3.1% at 11:55.",
    "text": "NSE Picks - ABCAPITAL (Swing list): the paper trade is down 3.1% at 11:55."
+  },
+  {
+   "id": "move:Swing:PTCIL:down@2026-12-07",
+   "ts": 1796636461,
+   "title": "NSE Picks: PTCIL (Swing list): the paper trade is down 3.1% at 15:10.",
+   "text": "NSE Picks - PTCIL (Swing list): the paper trade is down 3.1% at 15:10."
   }
  ]
 }
