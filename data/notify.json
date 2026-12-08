@@ -1,24 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:HINDUNILVR:up@2026-12-04",
-   "ts": 1796356578,
-   "title": "NSE Picks: HINDUNILVR (Swing list): the paper trade is up 3.3% at 09:25.",
-   "text": "NSE Picks - HINDUNILVR (Swing list): the paper trade is up 3.3% at 09:25."
-  },
-  {
-   "id": "move:Swing:OBEROIRLTY:down@2026-12-04",
-   "ts": 1796356578,
-   "title": "NSE Picks: OBEROIRLTY (Swing list): the paper trade is down 5.6% at 09:25.",
-   "text": "NSE Picks - OBEROIRLTY (Swing list): the paper trade is down 5.6% at 09:25."
-  },
-  {
-   "id": "move:Swing:SOBHA:down@2026-12-04",
-   "ts": 1796356578,
-   "title": "NSE Picks: SOBHA (Swing list): the paper trade is down 3.6% at 09:25.",
-   "text": "NSE Picks - SOBHA (Swing list): the paper trade is down 3.6% at 09:25."
-  },
-  {
    "id": "move:Swing:ABDL:up@2026-12-04",
    "ts": 1796356578,
    "title": "NSE Picks: ABDL (Swing list): the paper trade is up 3.6% at 09:25.",
@@ -179,6 +161,24 @@
    "ts": 1796702190,
    "title": "NSE Picks: BANKINDIA (Swing list): the paper trade is up 7.2% at 09:25.",
    "text": "NSE Picks - BANKINDIA (Swing list): the paper trade is up 7.2% at 09:25."
+  },
+  {
+   "id": "move:Swing:SOBHA:down@2026-12-08",
+   "ts": 1796703059,
+   "title": "NSE Picks: SOBHA (Swing list): the paper trade is down 3.6% at 09:40.",
+   "text": "NSE Picks - SOBHA (Swing list): the paper trade is down 3.6% at 09:40."
+  },
+  {
+   "id": "move:Swing:ZENTEC:down@2026-12-08",
+   "ts": 1796703059,
+   "title": "NSE Picks: ZENTEC (Swing list): the paper trade is down 3.2% at 09:40.",
+   "text": "NSE Picks - ZENTEC (Swing list): the paper trade is down 3.2% at 09:40."
+  },
+  {
+   "id": "move:Swing:PTCIL:down@2026-12-08",
+   "ts": 1796703059,
+   "title": "NSE Picks: PTCIL (Swing list): the paper trade is down 3.3% at 09:40.",
+   "text": "NSE Picks - PTCIL (Swing list): the paper trade is down 3.3% at 09:40."
   }
  ]
 }
