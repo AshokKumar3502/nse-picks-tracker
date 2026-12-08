@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:LODHA:down@2026-12-04",
-   "ts": 1796356578,
-   "title": "NSE Picks: LODHA (Swing list): the paper trade is down 3.3% at 09:25.",
-   "text": "NSE Picks - LODHA (Swing list): the paper trade is down 3.3% at 09:25."
-  },
-  {
    "id": "move:Swing:IREDA:down@2026-12-04",
    "ts": 1796357463,
    "title": "NSE Picks: IREDA (Swing list): the paper trade is down 4.0% at 09:40.",
@@ -179,6 +173,12 @@
    "ts": 1796725600,
    "title": "NSE Picks: today's intraday paper result: -Rs 446 on 2 trades after charges.",
    "text": "Best DATAPATTNS -Rs 11, worst BHARATFORG -Rs 434.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
+  },
+  {
+   "id": "evening@2026-12-08",
+   "ts": 1796737599,
+   "title": "NSE Picks: lists for tomorrow (made 07:16 PM)",
+   "text": "Swing desk rule (10 days): DEEPAKFERT, TATACHEM, SRF, COROMANDEL\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-10: US Fed rate decision (announced overnight, India time)."
   }
  ]
 }
