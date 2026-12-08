@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:ABDL:up@2026-12-04",
-   "ts": 1796356578,
-   "title": "NSE Picks: ABDL (Swing list): the paper trade is up 3.6% at 09:25.",
-   "text": "NSE Picks - ABDL (Swing list): the paper trade is up 3.6% at 09:25."
-  },
-  {
    "id": "move:Swing:LODHA:down@2026-12-04",
    "ts": 1796356578,
    "title": "NSE Picks: LODHA (Swing list): the paper trade is down 3.3% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796703059,
    "title": "NSE Picks: PTCIL (Swing list): the paper trade is down 3.3% at 09:40.",
    "text": "NSE Picks - PTCIL (Swing list): the paper trade is down 3.3% at 09:40."
+  },
+  {
+   "id": "result@2026-12-08",
+   "ts": 1796725600,
+   "title": "NSE Picks: today's intraday paper result: -Rs 446 on 2 trades after charges.",
+   "text": "Best DATAPATTNS -Rs 11, worst BHARATFORG -Rs 434.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
   }
  ]
 }
