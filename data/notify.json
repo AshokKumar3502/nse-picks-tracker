@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:LODHA:down@2026-12-07",
-   "ts": 1796615778,
-   "title": "NSE Picks: LODHA (Swing list): the paper trade is down 4.4% at 09:25.",
-   "text": "NSE Picks - LODHA (Swing list): the paper trade is down 4.4% at 09:25."
-  },
-  {
    "id": "move:Swing:HDFCAMC:down@2026-12-07",
    "ts": 1796618460,
    "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.1% at 10:10.",
@@ -179,6 +173,12 @@
    "ts": 1796793053,
    "title": "NSE Picks: ZENTEC (Swing list): the paper trade is up 4.4% at 10:40.",
    "text": "NSE Picks - ZENTEC (Swing list): the paper trade is up 4.4% at 10:40."
+  },
+  {
+   "id": "move:Swing:ABDL:down@2026-12-09",
+   "ts": 1796795760,
+   "title": "NSE Picks: ABDL (Swing list): the paper trade is down 3.5% at 11:25.",
+   "text": "NSE Picks - ABDL (Swing list): the paper trade is down 3.5% at 11:25."
   }
  ]
 }
