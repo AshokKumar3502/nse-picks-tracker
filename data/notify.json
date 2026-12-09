@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:SOBHA:down@2026-12-07",
-   "ts": 1796615778,
-   "title": "NSE Picks: SOBHA (Swing list): the paper trade is down 5.2% at 09:25.",
-   "text": "NSE Picks - SOBHA (Swing list): the paper trade is down 5.2% at 09:25."
-  },
-  {
    "id": "move:Swing:LODHA:down@2026-12-07",
    "ts": 1796615778,
    "title": "NSE Picks: LODHA (Swing list): the paper trade is down 4.4% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1796788580,
    "title": "NSE Picks: BANKINDIA (Swing list): the paper trade is up 6.7% at 09:25.",
    "text": "NSE Picks - BANKINDIA (Swing list): the paper trade is up 6.7% at 09:25."
+  },
+  {
+   "id": "move:Swing:ZENTEC:up@2026-12-09",
+   "ts": 1796793053,
+   "title": "NSE Picks: ZENTEC (Swing list): the paper trade is up 4.4% at 10:40.",
+   "text": "NSE Picks - ZENTEC (Swing list): the paper trade is up 4.4% at 10:40."
   }
  ]
 }
