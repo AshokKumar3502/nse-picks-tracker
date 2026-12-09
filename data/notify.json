@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:PTCIL:down@2026-12-07",
-   "ts": 1796636461,
-   "title": "NSE Picks: PTCIL (Swing list): the paper trade is down 3.1% at 15:10.",
-   "text": "NSE Picks - PTCIL (Swing list): the paper trade is down 3.1% at 15:10."
-  },
-  {
    "id": "evening@2026-12-07",
    "ts": 1796651120,
    "title": "NSE Picks: lists for tomorrow (made 07:15 PM)",
@@ -179,6 +173,12 @@
    "ts": 1796804744,
    "title": "NSE Picks: POWERINDIA (Swing list): the paper trade is down 3.0% at 13:55.",
    "text": "NSE Picks - POWERINDIA (Swing list): the paper trade is down 3.0% at 13:55."
+  },
+  {
+   "id": "evening@2026-12-09",
+   "ts": 1796823954,
+   "title": "NSE Picks: lists for tomorrow (made 07:15 PM)",
+   "text": "Swing desk rule (10 days): FORCEMOT, ASAHIINDIA, HCLTECH, BOSCHLTD, COFORGE\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-10: US Fed rate decision (announced overnight, India time)."
   }
  ]
 }
