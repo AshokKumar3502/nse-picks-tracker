@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:ABCAPITAL:down@2026-12-07",
-   "ts": 1796624749,
-   "title": "NSE Picks: ABCAPITAL (Swing list): the paper trade is down 3.1% at 11:55.",
-   "text": "NSE Picks - ABCAPITAL (Swing list): the paper trade is down 3.1% at 11:55."
-  },
-  {
    "id": "move:Swing:PTCIL:down@2026-12-07",
    "ts": 1796636461,
    "title": "NSE Picks: PTCIL (Swing list): the paper trade is down 3.1% at 15:10.",
@@ -179,6 +173,12 @@
    "ts": 1796799360,
    "title": "NSE Picks: UNITDSPR (Swing list): the paper trade is down 3.0% at 12:25.",
    "text": "NSE Picks - UNITDSPR (Swing list): the paper trade is down 3.0% at 12:25."
+  },
+  {
+   "id": "move:Swing:POWERINDIA:down@2026-12-09",
+   "ts": 1796804744,
+   "title": "NSE Picks: POWERINDIA (Swing list): the paper trade is down 3.0% at 13:55.",
+   "text": "NSE Picks - POWERINDIA (Swing list): the paper trade is down 3.0% at 13:55."
   }
  ]
 }
