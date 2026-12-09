@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:HDFCAMC:down@2026-12-07",
-   "ts": 1796618460,
-   "title": "NSE Picks: HDFCAMC (Swing list): the paper trade is down 3.1% at 10:10.",
-   "text": "NSE Picks - HDFCAMC (Swing list): the paper trade is down 3.1% at 10:10."
-  },
-  {
    "id": "move:Swing:ABCAPITAL:down@2026-12-07",
    "ts": 1796624749,
    "title": "NSE Picks: ABCAPITAL (Swing list): the paper trade is down 3.1% at 11:55.",
@@ -179,6 +173,12 @@
    "ts": 1796795760,
    "title": "NSE Picks: ABDL (Swing list): the paper trade is down 3.5% at 11:25.",
    "text": "NSE Picks - ABDL (Swing list): the paper trade is down 3.5% at 11:25."
+  },
+  {
+   "id": "move:Swing:UNITDSPR:down@2026-12-09",
+   "ts": 1796799360,
+   "title": "NSE Picks: UNITDSPR (Swing list): the paper trade is down 3.0% at 12:25.",
+   "text": "NSE Picks - UNITDSPR (Swing list): the paper trade is down 3.0% at 12:25."
   }
  ]
 }
