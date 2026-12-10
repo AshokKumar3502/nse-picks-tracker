@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:SOBHA:down@2026-12-08",
-   "ts": 1796703059,
-   "title": "NSE Picks: SOBHA (Swing list): the paper trade is down 3.6% at 09:40.",
-   "text": "NSE Picks - SOBHA (Swing list): the paper trade is down 3.6% at 09:40."
-  },
-  {
    "id": "move:Swing:ZENTEC:down@2026-12-08",
    "ts": 1796703059,
    "title": "NSE Picks: ZENTEC (Swing list): the paper trade is down 3.2% at 09:40.",
@@ -179,6 +173,12 @@
    "ts": 1796874990,
    "title": "NSE Picks: DEEPAKFERT (Swing list): the paper trade is down 3.2% at 09:25.",
    "text": "NSE Picks - DEEPAKFERT (Swing list): the paper trade is down 3.2% at 09:25."
+  },
+  {
+   "id": "move:Swing:GODREJCP:down@2026-12-10",
+   "ts": 1796876753,
+   "title": "NSE Picks: GODREJCP (Swing list): the paper trade is down 3.2% at 09:55.",
+   "text": "NSE Picks - GODREJCP (Swing list): the paper trade is down 3.2% at 09:55."
   }
  ]
 }
