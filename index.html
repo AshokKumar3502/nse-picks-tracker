@@ -244,7 +244,7 @@ footer a{font-weight:600}
   // ---------------- segments: one per kind of stock
   const SEGS = [
     {id: 'swing', name: 'Swing desk', sub: '10 days', color: 'var(--c-swing)', types: ['Swing'], key: 'list_date',
-     plan: 'Leading-sector stocks picked after the close, bought next morning at 9:20 (skipped if it opens 2%+ higher), sold at the day 10 close. Skips stocks with results inside the hold; trades while NIFTY is above its 200-day or most stocks are rising. Backtest 2019-2026: about +₹37 lakh on ₹50,000 trades, profitable every year.'},
+     plan: 'At most 5 swing stocks open at a time (about ₹2.5 lakh): when a trade sells after 10 days, the best new leading-sector stock fills its slot. Bought next morning at 9:20 (not if it opens 2%+ higher), sold at the day 10 close. Skips stocks with results inside the hold and stocks 15%+ above their 20-day average. Backtest 2019-2026: about +₹6 lakh on ₹2.5 lakh, 54% won.'},
     {id: 'results', name: 'Results jump', sub: '40 days', color: 'var(--c-res)', types: ['Results'], key: 'list_date',
      plan: 'Stocks that jumped on quarterly results AND closed higher again the next day: bought the morning after that at 9:20, held 40 trading days. Backtest 2019-2026: 64% of trades won, +₹9 lakh on ₹50,000 trades.'},
     {id: 'sell', name: 'Gap-up fade', sub: 'Intraday short', color: 'var(--c-sell)', types: ['Fade'], key: 'for_day', sameDay: true,
@@ -382,6 +382,10 @@ footer a{font-weight:600}
     if (seg.id === 'sell') {
       const F = D.fade_today;
       if (F && F.for_day === T) add(F.stand_aside ? 'Gap-up fade stands aside today.' : (F.count ? F.count + ' gap-up fade ' + (F.count === 1 ? 'stock' : 'stocks') + ' today.' : 'No F&O stock opened 3%+ higher today (' + F.scanned + ' checked).') + ((F.problems || []).length ? ' ' + F.problems.join('; ') : ''), (F.problems || []).length > 0);
+    }
+    if (seg.id === 'swing') {
+      const open = (D.rows || []).filter((r) => r.type === 'Swing' && r.list_date >= '2026-12-11' && r.buy_price && r.status !== 'Done');
+      add('Holding ' + open.length + ' of 5 slots' + (open.length ? ': ' + open.map((r) => r.symbol).join(', ') : '') + '. New picks come only when a slot is free.');
     }
     if (seg.id === 'results') {
       const R = D.results_today;
