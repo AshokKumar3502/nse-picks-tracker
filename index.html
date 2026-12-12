@@ -244,7 +244,7 @@ footer a{font-weight:600}
   // ---------------- segments: one per kind of stock
   const SEGS = [
     {id: 'swing', name: 'Swing desk', sub: '10 days', color: 'var(--c-swing)', types: ['Swing'], key: 'list_date',
-     plan: 'Leading-sector stocks picked after the close, bought next morning at 9:20, sold at the day 10 close. Backtest 2020-2026: +₹27.5 lakh on 4,818 trades of ₹50,000.'},
+     plan: 'Leading-sector stocks picked after the close, bought next morning at 9:20, sold at the day 10 close. Skips stocks with results inside the hold; trades while NIFTY is above its 200-day or most stocks are rising. Backtest 2019-2026: +₹38.7 lakh on 6,096 trades of ₹50,000, profitable every year.'},
     {id: 'results', name: 'Results jump', sub: '40 days', color: 'var(--c-res)', types: ['Results'], key: 'list_date',
      plan: 'Stocks that jumped on quarterly results: bought next morning at 9:20, held 40 trading days. Backtest 2020-2026: +₹11.5 lakh on 541 trades of ₹50,000.'},
     {id: 'sell', name: 'Gap-up fade', sub: 'Intraday short', color: 'var(--c-sell)', types: ['Fade'], key: 'for_day', sameDay: true,
