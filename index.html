@@ -280,6 +280,8 @@ footer a{font-weight:600}
     const sym = el('div', 'sym', r.symbol);
     if (r.verdict) sym.appendChild(el('span', 'badge ' + (r.verdict === 'TAKE' ? 'ok' : r.verdict === 'SKIP' ? 'bad' : 'warn'), r.verdict));
     if (r.type === 'Fade') sym.appendChild(el('span', 'badge bad', 'GAP-UP ' + pct(r.gap_pct)));
+    if (r.ai_verdict === 'OK') sym.appendChild(el('span', 'badge ok', 'AI OK'));
+    if (r.ai_verdict === 'VETO') sym.appendChild(el('span', 'badge bad', 'AI VETO'));
     if (r.chase) sym.appendChild(el('span', 'badge warn', 'CHASING ' + pct(r.chase_pct)));
     if (r.gap_skip) sym.appendChild(el('span', 'badge bad', 'SKIP: GAP ' + pct(r.gap_pct)));
     const p = plOf(r);
@@ -292,6 +294,7 @@ footer a{font-weight:600}
       const bar = el('div', 'bar'), fill = el('i'); fill.style.width = (done / hold * 100) + '%'; bar.appendChild(fill);
       b.append(bar, el('div', 'why', 'Day ' + done + ' of ' + hold + (r.reason ? ' · ' + r.reason : '')));
     } else if (r.reason) b.appendChild(el('div', 'why', r.reason));
+    if (r.ai_verdict === 'VETO' && r.ai_reason) b.appendChild(el('div', 'why nw', 'AI news-check: ' + r.ai_reason));
     const nw = (D.news || {})[r.symbol];
     if (nw && nw.length && !seg.sameDay) b.appendChild(el('div', 'why nw', (nw[0].filing ? 'NSE filing: ' : 'News: ') + nw[0].title));
     b.setAttribute('aria-label', r.symbol + ', ' + (p ? inr(p.v) : 'no result yet'));
