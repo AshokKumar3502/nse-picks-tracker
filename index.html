@@ -244,7 +244,7 @@ footer a{font-weight:600}
   // ---------------- segments: one per kind of stock
   const SEGS = [
     {id: 'swing', name: 'Swing desk', sub: '10 days', color: 'var(--c-swing)', types: ['Swing'], key: 'list_date',
-     plan: 'At most 5 swing stocks open at a time (about ₹2.5 lakh): when a trade sells after 10 days, the best new leading-sector stock fills its slot. Bought next morning at 9:20 (not if it opens 2%+ higher), sold at the day 10 close. Skips stocks with results inside the hold and stocks 15%+ above their 20-day average. Backtest 2019-2026: about +₹6 lakh on ₹2.5 lakh, 54% won.'},
+     plan: 'At most 5 swing stocks open at a time (about ₹2.5 lakh). Each pick is bought only on a dip to 1% below its list price within 3 days (no dip, no trade), then sold 10 trading days later. Skips stocks with results inside the hold and stocks 15%+ above their 20-day average. Backtest 2019-2026: about +₹6.8 lakh on ₹2.5 lakh, 59% won.'},
     {id: 'results', name: 'Results jump', sub: '40 days', color: 'var(--c-res)', types: ['Results'], key: 'list_date',
      plan: 'Stocks that jumped on quarterly results AND closed higher again the next day: bought the morning after that at 9:20, held 40 trading days. Backtest 2019-2026: 64% of trades won, +₹9 lakh on ₹50,000 trades.'},
     {id: 'sell', name: 'Gap-up fade', sub: 'Intraday short', color: 'var(--c-sell)', types: ['Fade'], key: 'for_day', sameDay: true,
@@ -263,6 +263,7 @@ footer a{font-weight:600}
   function stateLine(r, sameDay) {
     const sh = r.profit_shares ? ' · ' + r.profit_shares + ' sh' : '';
     const short = ['Short', 'Fade'].includes(r.type);
+    if (!r.buy_price && r.dip_limit) return r.status === 'Skipped' ? 'Not bought: no dip to ' + px(r.dip_limit) + ' in 3 days' : 'Waiting to buy on a dip to ' + px(r.dip_limit) + ' (up to 3 days)';
     if (!r.buy_price && r.gap_skip && r.type === 'Swing') return 'Not bought: opened ' + pct(r.gap_pct) + ' above the list price (no chasing)';
     if (!r.buy_price) return 'Waiting for the 9:20 AM ' + (short ? 'short' : 'buy');
     const first = (short ? 'Sold ' : 'Bought ') + px(r.buy_price) + sh;
