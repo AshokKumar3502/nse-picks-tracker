@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "evening@2026-12-10",
-   "ts": 1796910373,
-   "title": "NSE Picks: lists for tomorrow (made 07:16 PM)",
-   "text": "Swing desk rule (10 days): BBOX, COHANCE, WOCKPHARMA, RUBICON, MAXHEALTH\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-15: NIFTY weekly option expiry."
-  },
-  {
    "id": "fade@2026-12-11",
    "ts": 1796961318,
    "title": "NSE Picks: gap-up fade: 0 stock(s) opened 3%+ higher: none. Paper shorts, bought",
@@ -179,6 +173,12 @@
    "ts": 1797229562,
    "title": "NSE Picks: SRF (Swing list): the paper trade is down 3.1% at 11:55.",
    "text": "NSE Picks - SRF (Swing list): the paper trade is down 3.1% at 11:55."
+  },
+  {
+   "id": "move:Swing:GODREJCP:down@2026-12-14",
+   "ts": 1797234956,
+   "title": "NSE Picks: GODREJCP (Swing list): the paper trade is down 3.3% at 13:25.",
+   "text": "NSE Picks - GODREJCP (Swing list): the paper trade is down 3.3% at 13:25."
   }
  ]
 }
