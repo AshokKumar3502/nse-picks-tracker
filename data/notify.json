@@ -1,78 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:ZENTEC:up@2026-12-09",
-   "ts": 1796793053,
-   "title": "NSE Picks: ZENTEC (Swing list): the paper trade is up 4.4% at 10:40.",
-   "text": "NSE Picks - ZENTEC (Swing list): the paper trade is up 4.4% at 10:40."
-  },
-  {
-   "id": "move:Swing:ABDL:down@2026-12-09",
-   "ts": 1796795760,
-   "title": "NSE Picks: ABDL (Swing list): the paper trade is down 3.5% at 11:25.",
-   "text": "NSE Picks - ABDL (Swing list): the paper trade is down 3.5% at 11:25."
-  },
-  {
-   "id": "move:Swing:UNITDSPR:down@2026-12-09",
-   "ts": 1796799360,
-   "title": "NSE Picks: UNITDSPR (Swing list): the paper trade is down 3.0% at 12:25.",
-   "text": "NSE Picks - UNITDSPR (Swing list): the paper trade is down 3.0% at 12:25."
-  },
-  {
-   "id": "move:Swing:POWERINDIA:down@2026-12-09",
-   "ts": 1796804744,
-   "title": "NSE Picks: POWERINDIA (Swing list): the paper trade is down 3.0% at 13:55.",
-   "text": "NSE Picks - POWERINDIA (Swing list): the paper trade is down 3.0% at 13:55."
-  },
-  {
-   "id": "evening@2026-12-09",
-   "ts": 1796823954,
-   "title": "NSE Picks: lists for tomorrow (made 07:15 PM)",
-   "text": "Swing desk rule (10 days): FORCEMOT, ASAHIINDIA, HCLTECH, BOSCHLTD, COFORGE\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-10: US Fed rate decision (announced overnight, India time)."
-  },
-  {
-   "id": "fade@2026-12-10",
-   "ts": 1796874990,
-   "title": "NSE Picks: gap-up fade: 0 stock(s) opened 3%+ higher: none. Paper shorts, bought",
-   "text": "NSE Picks - gap-up fade: 0 stock(s) opened 3%+ higher: none. Paper shorts, bought back at 3:15 PM."
-  },
-  {
-   "id": "move:Swing:OBEROIRLTY:down@2026-12-10",
-   "ts": 1796874990,
-   "title": "NSE Picks: OBEROIRLTY (Swing list): the paper trade is down 5.1% at 09:25.",
-   "text": "NSE Picks - OBEROIRLTY (Swing list): the paper trade is down 5.1% at 09:25."
-  },
-  {
-   "id": "move:Swing:SOBHA:down@2026-12-10",
-   "ts": 1796874990,
-   "title": "NSE Picks: SOBHA (Swing list): the paper trade is down 4.0% at 09:25.",
-   "text": "NSE Picks - SOBHA (Swing list): the paper trade is down 4.0% at 09:25."
-  },
-  {
-   "id": "move:Swing:ABDL:down@2026-12-10",
-   "ts": 1796874990,
-   "title": "NSE Picks: ABDL (Swing list): the paper trade is down 4.7% at 09:25.",
-   "text": "NSE Picks - ABDL (Swing list): the paper trade is down 4.7% at 09:25."
-  },
-  {
-   "id": "move:Swing:LODHA:down@2026-12-10",
-   "ts": 1796874990,
-   "title": "NSE Picks: LODHA (Swing list): the paper trade is down 5.3% at 09:25.",
-   "text": "NSE Picks - LODHA (Swing list): the paper trade is down 5.3% at 09:25."
-  },
-  {
-   "id": "move:Swing:ZENTEC:up@2026-12-10",
-   "ts": 1796874990,
-   "title": "NSE Picks: ZENTEC (Swing list): the paper trade is up 4.8% at 09:25.",
-   "text": "NSE Picks - ZENTEC (Swing list): the paper trade is up 4.8% at 09:25."
-  },
-  {
-   "id": "move:Swing:PTCIL:down@2026-12-10",
-   "ts": 1796874990,
-   "title": "NSE Picks: PTCIL (Swing list): the paper trade is down 17.7% at 09:25.",
-   "text": "NSE Picks - PTCIL (Swing list): the paper trade is down 17.7% at 09:25."
-  },
-  {
    "id": "move:Swing:BANKINDIA:up@2026-12-10",
    "ts": 1796874990,
    "title": "NSE Picks: BANKINDIA (Swing list): the paper trade is up 6.8% at 09:25.",
@@ -179,6 +107,78 @@
    "ts": 1796996768,
    "title": "NSE Picks: lists for tomorrow (made 07:16 PM)",
    "text": "Swing desk rule (10 days): COHANCE, RUBICON, MAXHEALTH, NH, VIJAYA\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-15: NIFTY weekly option expiry."
+  },
+  {
+   "id": "fade@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: gap-up fade: 1 stock(s) opened 3%+ higher: PATANJALI. Paper shorts, b",
+   "text": "NSE Picks - gap-up fade: 1 stock(s) opened 3%+ higher: PATANJALI. Paper shorts, bought back at 3:15 PM."
+  },
+  {
+   "id": "move:Swing:OBEROIRLTY:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: OBEROIRLTY (Swing list): the paper trade is down 5.4% at 09:25.",
+   "text": "NSE Picks - OBEROIRLTY (Swing list): the paper trade is down 5.4% at 09:25."
+  },
+  {
+   "id": "move:Swing:SOBHA:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: SOBHA (Swing list): the paper trade is down 4.3% at 09:25.",
+   "text": "NSE Picks - SOBHA (Swing list): the paper trade is down 4.3% at 09:25."
+  },
+  {
+   "id": "move:Swing:ABDL:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: ABDL (Swing list): the paper trade is down 6.8% at 09:25.",
+   "text": "NSE Picks - ABDL (Swing list): the paper trade is down 6.8% at 09:25."
+  },
+  {
+   "id": "move:Swing:LODHA:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: LODHA (Swing list): the paper trade is down 4.8% at 09:25.",
+   "text": "NSE Picks - LODHA (Swing list): the paper trade is down 4.8% at 09:25."
+  },
+  {
+   "id": "move:Swing:POWERINDIA:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: POWERINDIA (Swing list): the paper trade is down 4.1% at 09:25.",
+   "text": "NSE Picks - POWERINDIA (Swing list): the paper trade is down 4.1% at 09:25."
+  },
+  {
+   "id": "move:Swing:PTCIL:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: PTCIL (Swing list): the paper trade is down 9.7% at 09:25.",
+   "text": "NSE Picks - PTCIL (Swing list): the paper trade is down 9.7% at 09:25."
+  },
+  {
+   "id": "move:Swing:BANKINDIA:up@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: BANKINDIA (Swing list): the paper trade is up 4.0% at 09:25.",
+   "text": "NSE Picks - BANKINDIA (Swing list): the paper trade is up 4.0% at 09:25."
+  },
+  {
+   "id": "move:Swing:IREDA:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: IREDA (Swing list): the paper trade is down 4.5% at 09:25.",
+   "text": "NSE Picks - IREDA (Swing list): the paper trade is down 4.5% at 09:25."
+  },
+  {
+   "id": "move:Swing:LICHSGFIN:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: LICHSGFIN (Swing list): the paper trade is down 5.3% at 09:25.",
+   "text": "NSE Picks - LICHSGFIN (Swing list): the paper trade is down 5.3% at 09:25."
+  },
+  {
+   "id": "move:Swing:DEEPAKFERT:down@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: DEEPAKFERT (Swing list): the paper trade is down 5.0% at 09:25.",
+   "text": "NSE Picks - DEEPAKFERT (Swing list): the paper trade is down 5.0% at 09:25."
+  },
+  {
+   "id": "move:Swing:FORCEMOT:up@2026-12-14",
+   "ts": 1797220590,
+   "title": "NSE Picks: FORCEMOT (Swing list): the paper trade is up 3.6% at 09:25.",
+   "text": "NSE Picks - FORCEMOT (Swing list): the paper trade is up 3.6% at 09:25."
   }
  ]
 }
