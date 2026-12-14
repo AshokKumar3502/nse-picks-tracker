@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:LICHSGFIN:down@2026-12-10",
-   "ts": 1796874990,
-   "title": "NSE Picks: LICHSGFIN (Swing list): the paper trade is down 3.5% at 09:25.",
-   "text": "NSE Picks - LICHSGFIN (Swing list): the paper trade is down 3.5% at 09:25."
-  },
-  {
    "id": "move:Swing:DEEPAKFERT:down@2026-12-10",
    "ts": 1796874990,
    "title": "NSE Picks: DEEPAKFERT (Swing list): the paper trade is down 3.2% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1797223275,
    "title": "NSE Picks: COFORGE (Swing list): the paper trade is up 3.5% at 10:10.",
    "text": "NSE Picks - COFORGE (Swing list): the paper trade is up 3.5% at 10:10."
+  },
+  {
+   "id": "move:Swing:COHANCE:down@2026-12-14",
+   "ts": 1797225061,
+   "title": "NSE Picks: COHANCE (Swing list): the paper trade is down 3.1% at 10:40.",
+   "text": "NSE Picks - COHANCE (Swing list): the paper trade is down 3.1% at 10:40."
   }
  ]
 }
