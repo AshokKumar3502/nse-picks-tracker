@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "fade@2026-12-11",
-   "ts": 1796961318,
-   "title": "NSE Picks: gap-up fade: 0 stock(s) opened 3%+ higher: none. Paper shorts, bought",
-   "text": "NSE Picks - gap-up fade: 0 stock(s) opened 3%+ higher: none. Paper shorts, bought back at 3:15 PM."
-  },
-  {
    "id": "move:Swing:SOBHA:down@2026-12-11",
    "ts": 1796961318,
    "title": "NSE Picks: SOBHA (Swing list): the paper trade is down 5.9% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1797234956,
    "title": "NSE Picks: GODREJCP (Swing list): the paper trade is down 3.3% at 13:25.",
    "text": "NSE Picks - GODREJCP (Swing list): the paper trade is down 3.3% at 13:25."
+  },
+  {
+   "id": "result@2026-12-14",
+   "ts": 1797244010,
+   "title": "NSE Picks: today's intraday paper result: -Rs 1,445 on 1 trades after charges.",
+   "text": "Best PATANJALI -Rs 1,445, worst PATANJALI -Rs 1,445.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
   }
  ]
 }
