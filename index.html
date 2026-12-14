@@ -281,6 +281,8 @@ footer a{font-weight:600}
     const sym = el('div', 'sym', r.symbol);
     if (r.verdict) sym.appendChild(el('span', 'badge ' + (r.verdict === 'TAKE' ? 'ok' : r.verdict === 'SKIP' ? 'bad' : 'warn'), r.verdict));
     if (r.type === 'Fade') sym.appendChild(el('span', 'badge bad', 'GAP-UP ' + pct(r.gap_pct)));
+    const FT = D.fade_today;
+    if (r.type === 'Fade' && FT && !FT.stand_aside && FT.best === r.symbol && r.for_day === FT.for_day) sym.appendChild(el('span', 'badge ok', 'BEST SHORT TODAY'));
     if (r.ai_verdict === 'OK') sym.appendChild(el('span', 'badge ok', 'NEWS OK'));
     if (r.ai_verdict === 'VETO') sym.appendChild(el('span', 'badge bad', 'NEWS VETO'));
     if (r.chase) sym.appendChild(el('span', 'badge warn', 'CHASING ' + pct(r.chase_pct)));
@@ -386,6 +388,8 @@ footer a{font-weight:600}
     if (seg.id === 'sell') {
       const F = D.fade_today;
       if (F && F.for_day === T) add(F.stand_aside ? 'Gap-up fade stands aside today.' : (F.count ? F.count + ' gap-up fade ' + (F.count === 1 ? 'stock' : 'stocks') + ' today.' : 'No F&O stock opened 3%+ higher today (' + F.scanned + ' checked).') + ((F.problems || []).length ? ' ' + F.problems.join('; ') : ''), (F.problems || []).length > 0);
+      const W = F && F.for_day === T && F.long_watch;
+      if (W) add('Watch only, weak long idea (not counted in P&L): ' + W.symbol + ' opened ' + pct(W.gap_pct) + ' at ' + px(W.open) + '. Buying the biggest gap-down won only 45% of trades in 2019-2026.', true);
     }
     if (seg.id === 'swing') {
       const open = (D.rows || []).filter((r) => r.type === 'Swing' && r.list_date >= '2026-12-11' && r.buy_price && r.status !== 'Done');
