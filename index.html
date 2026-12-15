@@ -124,6 +124,8 @@ a{color:var(--accent)}
 .badge{font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--soft)}
 .badge.ok{color:var(--up);border-color:color-mix(in srgb,var(--up) 45%,var(--line))}
 .badge.bad{color:var(--down);border-color:color-mix(in srgb,var(--down) 45%,var(--line))}
+.card .checks{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.card .checks .badge{font-size:11.5px;letter-spacing:0;font-weight:600;padding:3px 9px}
 .badge.warn{color:var(--warn);border-color:color-mix(in srgb,var(--warn) 45%,var(--line))}
 .empty{padding:28px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:var(--r);font-size:14px}
 .past{margin-top:22px}
@@ -302,6 +304,15 @@ footer a{font-weight:600}
       const bar = el('div', 'bar'), fill = el('i'); fill.style.width = (done / hold * 100) + '%'; bar.appendChild(fill);
       b.append(bar, el('div', 'why', 'Day ' + done + ' of ' + hold + (r.reason ? ' · ' + r.reason : '')));
     } else if (r.reason) b.appendChild(el('div', 'why', r.reason));
+    if (seg.id === 'top') {          // three quick checks, green = good, red = careful
+      const ck = el('div', 'checks'), P = r.past || {};
+      const chip = (good, txt) => ck.appendChild(el('span', 'badge ' + (good ? 'ok' : 'bad'), (good ? '✓ ' : '! ') + txt));
+      chip(P.n && P.won * 2 >= P.n, P.n ? 'Before: ' + P.won + ' of ' + P.n + ' won' : 'New stock for this rule');
+      if (P.n) chip(P.worst_rs > -5000, 'Worst: ' + inr(P.worst_rs));
+      if (r.type === 'Fade') chip(r.ai_verdict !== 'VETO', r.ai_verdict === 'VETO' ? 'News today: read it' : 'No news warning');
+      else chip(true, 'No results in the 10 days');
+      b.appendChild(ck);
+    }
     if (r.ai_verdict === 'VETO' && r.ai_reason) b.appendChild(el('div', 'why nw', 'News check: ' + r.ai_reason));
     const nw = (D.news || {})[r.symbol];
     if (nw && nw.length && !sd) b.appendChild(el('div', 'why nw', (nw[0].filing ? 'NSE filing: ' : 'News: ') + nw[0].title));
@@ -392,6 +403,9 @@ footer a{font-weight:600}
         const r = sb.find((x) => x.key === k);
         if (r && r.closed) add(nm + ' so far: ' + r.closed + ' finished, ' + (r.win_pct || 0).toFixed(0) + '% made money, ' + inr(r.total_net_rs) + ' after charges.', (r.total_net_rs || 0) < 0);
       }
+      const M = D.mood_today, FI = D.fii;
+      if (M || FI) add('Market: ' + (M ? (M.label === 'Bearish' ? '! NIFTY weak' : '✓ NIFTY ' + M.label.toLowerCase()) + (M.stretched ? ' (stretched)' : '') : '') +
+        (FI && FI.label ? ' · ' + (/HEADWIND/.test(FI.label) ? '! FIIs selling' : /SUPPORT/.test(FI.label) ? '✓ FIIs buying' : 'FIIs mixed') : ''), (M && M.label === 'Bearish') || (FI && /HEADWIND/.test(FI.label || '')));
       const F = D.fade_today;
       if (F && F.for_day === T && (F.stand_aside || !F.count)) add('No gap-up short today' + (F.stand_aside ? ' (the rule stands aside)' : ' (no F&O stock opened 3%+ higher)') + '.');
     }
