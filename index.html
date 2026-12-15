@@ -394,6 +394,14 @@ footer a{font-weight:600}
     if (seg.id === 'swing') {
       const open = (D.rows || []).filter((r) => r.type === 'Swing' && r.list_date >= '2026-12-11' && r.buy_price && r.status !== 'Done');
       add('Holding ' + open.length + ' of 5 slots' + (open.length ? ': ' + open.map((r) => r.symbol).join(', ') : '') + '. New picks come only when a slot is free.');
+      const ST = D.swing_today;
+      if (ST) {
+        const mv = (a) => a.map((m) => m.symbol + ' ' + inr(m.rs)).join(', ');
+        add('Last session (' + dLong(ST.day) + '): ' + inr(ST.total_rs) + ' on ' + ST.trades + ' trades, before charges.', ST.total_rs < 0);
+        add('By sector: ' + ST.sectors.map((s) => s.sector + ' ' + inr(s.rs) + ' (' + s.trades + ')').join(' · '));
+        add('Biggest falls: ' + mv(ST.worst) + (ST.best.length ? '. Biggest gains: ' + mv(ST.best) : '') + '.');
+        add('Why: ' + ST.why.join(' '));
+      }
     }
     if (seg.id === 'results') {
       const R = D.results_today;
