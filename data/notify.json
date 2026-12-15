@@ -1,18 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:LICHSGFIN:down@2026-12-14",
-   "ts": 1797220590,
-   "title": "NSE Picks: LICHSGFIN (Swing list): the paper trade is down 5.3% at 09:25.",
-   "text": "NSE Picks - LICHSGFIN (Swing list): the paper trade is down 5.3% at 09:25."
-  },
-  {
-   "id": "move:Swing:DEEPAKFERT:down@2026-12-14",
-   "ts": 1797220590,
-   "title": "NSE Picks: DEEPAKFERT (Swing list): the paper trade is down 5.0% at 09:25.",
-   "text": "NSE Picks - DEEPAKFERT (Swing list): the paper trade is down 5.0% at 09:25."
-  },
-  {
    "id": "move:Swing:FORCEMOT:up@2026-12-14",
    "ts": 1797220590,
    "title": "NSE Picks: FORCEMOT (Swing list): the paper trade is up 3.6% at 09:25.",
@@ -179,6 +167,18 @@
    "ts": 1797315964,
    "title": "NSE Picks: NH (Swing list): the paper trade is down 3.0% at 11:55.",
    "text": "NSE Picks - NH (Swing list): the paper trade is down 3.0% at 11:55."
+  },
+  {
+   "id": "move:Swing:TATACHEM:down@2026-12-15",
+   "ts": 1797327674,
+   "title": "NSE Picks: TATACHEM (Swing list): the paper trade is down 3.1% at 15:10.",
+   "text": "NSE Picks - TATACHEM (Swing list): the paper trade is down 3.1% at 15:10."
+  },
+  {
+   "id": "move:Swing:RUBICON:up@2026-12-15",
+   "ts": 1797327674,
+   "title": "NSE Picks: RUBICON (Swing list): the paper trade is up 3.7% at 15:10.",
+   "text": "NSE Picks - RUBICON (Swing list): the paper trade is up 3.7% at 15:10."
   }
  ]
 }
