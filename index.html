@@ -243,6 +243,9 @@ footer a{font-weight:600}
 
   // ---------------- segments: one per kind of stock
   const SEGS = [
+    {id: 'top', name: 'Top pick', sub: '1 swing + 1 short a day', color: 'var(--c-buy)', types: ['Best', 'Fade'], key: 'trade_on',
+     only: (r) => r.type === 'Best' || r.rank === 1,
+     plan: 'One swing stock and one intraday short a day, the picks with the best record in the 2019-2026 tests. Swing: the swing desk\'s top-ranked stock each evening (whatever the slots), bought next morning at 9:20 unless it opens 2%+ higher, sold at the 10th day\'s close: 56% won, +₹11.4 lakh on ₹50,000 trades. Short: the biggest gap-up F&O stock, shorted at 9:20, bought back at 3:15: 60% won, +₹2.3 lakh. No pick is a sure thing: about 4 in 10 still lose.'},
     {id: 'swing', name: 'Swing desk', sub: '10 days', color: 'var(--c-swing)', types: ['Swing'], key: 'list_date',
      plan: 'At most 5 swing stocks open at a time (about ₹2.5 lakh). Each pick is bought only on a dip to 1% below its list price within 3 days (no dip, no trade), then sold 10 trading days later. Skips stocks with results inside the hold and stocks 15%+ above their 20-day average. Backtest 2019-2026: about +₹6.8 lakh on ₹2.5 lakh, 59% won.'},
     {id: 'results', name: 'Results jump', sub: '40 days', color: 'var(--c-res)', types: ['Results'], key: 'list_date',
@@ -252,7 +255,7 @@ footer a{font-weight:600}
     {id: 'score', name: 'Scoreboard', sub: 'Which rule works', color: 'var(--c-score)'},
     {id: 'bt', name: 'Backtest', sub: 'Last 6 months', color: 'var(--c-res)'},
   ];
-  let D = null, IDX = [], cur = 'swing';
+  let D = null, IDX = [], cur = 'top';
 
   function plOf(r) {           // final after charges, else live before charges
     if (N(r.profit_net) !== null && (r.status === 'Done' || ['Intraday', 'Short', 'Fade'].includes(r.type))) return {v: N(r.profit_net), live: false};
@@ -278,9 +281,11 @@ footer a{font-weight:600}
   }
   function card(r, seg) {
     const b = el('button', 'card'); b.type = 'button'; b.style.setProperty('--seg', seg.color);
+    const sd = seg.sameDay || ['Fade', 'Short', 'Intraday'].includes(r.type);
     const sym = el('div', 'sym', r.symbol);
     if (r.verdict) sym.appendChild(el('span', 'badge ' + (r.verdict === 'TAKE' ? 'ok' : r.verdict === 'SKIP' ? 'bad' : 'warn'), r.verdict));
     if (r.type === 'Fade') sym.appendChild(el('span', 'badge bad', 'GAP-UP ' + pct(r.gap_pct)));
+    if (seg.id === 'top') sym.appendChild(el('span', 'badge ' + (r.type === 'Fade' ? 'bad' : 'ok'), r.type === 'Fade' ? 'SHORT · TODAY' : 'SWING · 10 DAYS'));
     const FT = D.fade_today;
     if (r.type === 'Fade' && FT && !FT.stand_aside && FT.best === r.symbol && r.for_day === FT.for_day) sym.appendChild(el('span', 'badge ok', 'BEST SHORT TODAY'));
     if (r.ai_verdict === 'OK') sym.appendChild(el('span', 'badge ok', 'NEWS OK'));
@@ -289,23 +294,23 @@ footer a{font-weight:600}
     if (r.gap_skip) sym.appendChild(el('span', 'badge bad', 'SKIP: GAP ' + pct(r.gap_pct)));
     const p = plOf(r);
     const plEl = el('div', 'pl ' + tone(p && p.v), p ? inr(p.v) : '–');
-    const pctTxt = seg.sameDay ? (N(r.sell_price) !== null ? pct(r.day_pct) : pct(r.now_pct)) : pct(N(r.now_pct) !== null ? r.now_pct : r.latest_pct);
-    b.append(sym, plEl, el('div', 'px', stateLine(r, seg.sameDay)),
+    const pctTxt = sd ? (N(r.sell_price) !== null ? pct(r.day_pct) : pct(r.now_pct)) : pct(N(r.now_pct) !== null ? r.now_pct : r.latest_pct);
+    b.append(sym, plEl, el('div', 'px', stateLine(r, sd)),
       el('div', 'pct ' + tone(p && p.v), p ? (p.live ? 'now · ' : 'after charges · ') + pctTxt : ''));
-    if (!seg.sameDay && r.buy_price) {
+    if (!sd && r.buy_price) {
       const hold = N(r.hold_days) || 5, done = Math.min(N(r.sessions_after) || 0, hold);
       const bar = el('div', 'bar'), fill = el('i'); fill.style.width = (done / hold * 100) + '%'; bar.appendChild(fill);
       b.append(bar, el('div', 'why', 'Day ' + done + ' of ' + hold + (r.reason ? ' · ' + r.reason : '')));
     } else if (r.reason) b.appendChild(el('div', 'why', r.reason));
     if (r.ai_verdict === 'VETO' && r.ai_reason) b.appendChild(el('div', 'why nw', 'News check: ' + r.ai_reason));
     const nw = (D.news || {})[r.symbol];
-    if (nw && nw.length && !seg.sameDay) b.appendChild(el('div', 'why nw', (nw[0].filing ? 'NSE filing: ' : 'News: ') + nw[0].title));
+    if (nw && nw.length && !sd) b.appendChild(el('div', 'why nw', (nw[0].filing ? 'NSE filing: ' : 'News: ') + nw[0].title));
     b.setAttribute('aria-label', r.symbol + ', ' + (p ? inr(p.v) : 'no result yet'));
     b.addEventListener('click', () => openChart(r, seg));
     return b;
   }
   function groups(seg) {
-    const rows = (D.rows || []).filter((r) => seg.types.includes(r.type));
+    const rows = (D.rows || []).filter((r) => seg.types.includes(r.type) && (!seg.only || seg.only(r)));
     const days = [...new Set(rows.map((r) => r[seg.key]))].filter(Boolean).sort().reverse();
     return days.map((d) => ({day: d, rows: rows.filter((r) => r[seg.key] === d).sort((a, b) => (a.type > b.type ? 1 : a.type < b.type ? -1 : a.rank - b.rank))}));
   }
@@ -381,6 +386,15 @@ footer a{font-weight:600}
   }
   function notesFor(seg) {
     const out = [], T = todayIST(), add = (txt, warn) => out.push(el('div', 'note' + (warn ? ' warn' : ''), txt));
+    if (seg.id === 'top') {
+      const sb = (D.scoreboard || {}).rows || [];
+      for (const [k, nm] of [['best_swing', 'Best swing'], ['fade_best', 'Best short']]) {
+        const r = sb.find((x) => x.key === k);
+        if (r && r.closed) add(nm + ' so far: ' + r.closed + ' finished, ' + (r.win_pct || 0).toFixed(0) + '% made money, ' + inr(r.total_net_rs) + ' after charges.', (r.total_net_rs || 0) < 0);
+      }
+      const F = D.fade_today;
+      if (F && F.for_day === T && (F.stand_aside || !F.count)) add('No gap-up short today' + (F.stand_aside ? ' (the rule stands aside)' : ' (no F&O stock opened 3%+ higher)') + '.');
+    }
     if (seg.id === 'buy') {
       const s = (D.scoreboard || {}).rows || [], r = s.find((x) => x.key === 'intraday');
       if (r && r.closed) add('So far: ' + r.closed + ' trades, ' + (r.win_pct || 0).toFixed(0) + '% made money, ' + inr(r.total_net_rs) + ' after charges. ' + (r.verdict || ''), (r.total_net_rs || 0) < 0);
@@ -426,7 +440,7 @@ footer a{font-weight:600}
     const nts = notesFor(seg); if (nts.length) { const n = el('div', 'notes'); n.append(...nts); box.appendChild(n); }
     if (!latest) { box.appendChild(el('div', 'empty', 'No list yet. It appears here as soon as the agents make one.')); return; }
     const made = latest.rows.find((r) => r.made_at);
-    const lab = el('div', 'day-label'); lab.append(el('b', '', (seg.sameDay ? 'For ' : 'Made ') + dLong(latest.day)), el('span', '', made ? 'made ' + t12(made.made_at) : ''));
+    const lab = el('div', 'day-label'); lab.append(el('b', '', (seg.sameDay || seg.key === 'trade_on' ? 'For ' : 'Made ') + dLong(latest.day)), el('span', '', made ? 'made ' + t12(made.made_at) : ''));
     box.appendChild(lab);
     const cs = el('div', 'cards'); cs.append(...latest.rows.map((r) => card(r, seg))); box.appendChild(cs);
     if (gs.length > 1) {
@@ -495,7 +509,7 @@ footer a{font-weight:600}
   // ---------------- candle chart sheet
   let chartDoc = null, chartRow = null;
   function openChart(r, seg) {
-    chartRow = r; $('sh-sym').textContent = r.symbol; $('sh-sub').textContent = seg.name + ' · ' + dLong(seg.sameDay ? r.for_day : r.list_date);
+    chartRow = r; $('sh-sym').textContent = r.symbol; $('sh-sub').textContent = seg.name + ' · ' + dLong(seg.sameDay || r.type === 'Fade' ? r.for_day : r.list_date);
     $('sh-views').replaceChildren(); $('sh-legend').replaceChildren(); $('sh-chart').replaceChildren(el('div', 'skel'));
     const nb = $('sh-news'); nb.replaceChildren();
     const nw = (D.news || {})[r.symbol] || [];
@@ -513,7 +527,7 @@ footer a{font-weight:600}
       .then((x) => { if (!x.ok) throw new Error('no chart'); return x.json(); })
       .then((doc) => {
         chartDoc = doc;
-        const day = seg.sameDay ? r.for_day : (r.buy_date || r.trade_on);
+        const day = seg.sameDay || r.type === 'Fade' ? r.for_day : (r.buy_date || r.trade_on);
         const views = [];
         if (doc.m5 && doc.m5[day]) views.push({label: '5-min · ' + dLong(day), bars: doc.m5[day], intra: true});
         if ((doc.daily || []).length) views.push({label: 'Daily · 3 months', bars: doc.daily.slice(-66), intra: false});
