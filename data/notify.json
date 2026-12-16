@@ -1,18 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:BBOX:down@2026-12-15",
-   "ts": 1797306993,
-   "title": "NSE Picks: BBOX (Swing list): the paper trade is down 6.7% at 09:25.",
-   "text": "NSE Picks - BBOX (Swing list): the paper trade is down 6.7% at 09:25."
-  },
-  {
-   "id": "move:Swing:COHANCE:down@2026-12-15",
-   "ts": 1797306993,
-   "title": "NSE Picks: COHANCE (Swing list): the paper trade is down 4.8% at 09:25.",
-   "text": "NSE Picks - COHANCE (Swing list): the paper trade is down 4.8% at 09:25."
-  },
-  {
    "id": "move:Swing:OBEROIRLTY:down@2026-12-15",
    "ts": 1797307875,
    "title": "NSE Picks: OBEROIRLTY (Swing list): the paper trade is down 3.4% at 09:40.",
@@ -179,6 +167,18 @@
    "ts": 1797393380,
    "title": "NSE Picks: RUBICON (Swing list): the paper trade is up 4.2% at 09:25.",
    "text": "NSE Picks - RUBICON (Swing list): the paper trade is up 4.2% at 09:25."
+  },
+  {
+   "id": "move:Swing:GODREJCP:down@2026-12-16",
+   "ts": 1797394275,
+   "title": "NSE Picks: GODREJCP (Swing list): the paper trade is down 3.3% at 09:40.",
+   "text": "NSE Picks - GODREJCP (Swing list): the paper trade is down 3.3% at 09:40."
+  },
+  {
+   "id": "move:Swing:VIJAYA:down@2026-12-16",
+   "ts": 1797394275,
+   "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 3.7% at 09:40.",
+   "text": "NSE Picks - VIJAYA (Swing list): the paper trade is down 3.7% at 09:40."
   }
  ]
 }
