@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "evening@2026-12-15",
-   "ts": 1797342379,
-   "title": "NSE Picks: lists for tomorrow (made 07:16 PM)",
-   "text": "Swing desk rule (10 days): none\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-22: NIFTY weekly option expiry."
-  },
-  {
    "id": "fade@2026-12-16",
    "ts": 1797393380,
    "title": "NSE Picks: gap-up fade: 0 stock(s) opened 3%+ higher: none. Paper shorts, bought",
@@ -179,6 +173,12 @@
    "ts": 1797405059,
    "title": "NSE Picks: WOCKPHARMA (Swing list): the paper trade is down 3.1% at 12:40.",
    "text": "NSE Picks - WOCKPHARMA (Swing list): the paper trade is down 3.1% at 12:40."
+  },
+  {
+   "id": "evening@2026-12-16",
+   "ts": 1797428716,
+   "title": "NSE Picks: lists for tomorrow (made 07:15 PM)",
+   "text": "Swing desk rule (10 days): none\nResults jump (40 days): none\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-22: NIFTY weekly option expiry."
   }
  ]
 }
