@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:HCLTECH:down@2026-12-15",
-   "ts": 1797308756,
-   "title": "NSE Picks: HCLTECH (Swing list): the paper trade is down 3.2% at 09:55.",
-   "text": "NSE Picks - HCLTECH (Swing list): the paper trade is down 3.2% at 09:55."
-  },
-  {
    "id": "move:Swing:COROMANDEL:up@2026-12-15",
    "ts": 1797309664,
    "title": "NSE Picks: COROMANDEL (Swing list): the paper trade is up 3.2% at 10:10.",
@@ -179,6 +173,12 @@
    "ts": 1797396070,
    "title": "NSE Picks: CRAFTSMAN (Swing list): the paper trade is up 3.8% at 10:10.",
    "text": "NSE Picks - CRAFTSMAN (Swing list): the paper trade is up 3.8% at 10:10."
+  },
+  {
+   "id": "move:Swing:SRF:down@2026-12-16",
+   "ts": 1797403263,
+   "title": "NSE Picks: SRF (Swing list): the paper trade is down 3.5% at 12:10.",
+   "text": "NSE Picks - SRF (Swing list): the paper trade is down 3.5% at 12:10."
   }
  ]
 }
