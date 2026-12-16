@@ -1,24 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:COROMANDEL:up@2026-12-15",
-   "ts": 1797309664,
-   "title": "NSE Picks: COROMANDEL (Swing list): the paper trade is up 3.2% at 10:10.",
-   "text": "NSE Picks - COROMANDEL (Swing list): the paper trade is up 3.2% at 10:10."
-  },
-  {
-   "id": "move:Swing:NH:down@2026-12-15",
-   "ts": 1797315964,
-   "title": "NSE Picks: NH (Swing list): the paper trade is down 3.0% at 11:55.",
-   "text": "NSE Picks - NH (Swing list): the paper trade is down 3.0% at 11:55."
-  },
-  {
-   "id": "move:Swing:TATACHEM:down@2026-12-15",
-   "ts": 1797327674,
-   "title": "NSE Picks: TATACHEM (Swing list): the paper trade is down 3.1% at 15:10.",
-   "text": "NSE Picks - TATACHEM (Swing list): the paper trade is down 3.1% at 15:10."
-  },
-  {
    "id": "move:Swing:RUBICON:up@2026-12-15",
    "ts": 1797327674,
    "title": "NSE Picks: RUBICON (Swing list): the paper trade is up 3.7% at 15:10.",
@@ -179,6 +161,24 @@
    "ts": 1797403263,
    "title": "NSE Picks: SRF (Swing list): the paper trade is down 3.5% at 12:10.",
    "text": "NSE Picks - SRF (Swing list): the paper trade is down 3.5% at 12:10."
+  },
+  {
+   "id": "move:Best:BANKINDIA:down@2026-12-16",
+   "ts": 1797404156,
+   "title": "NSE Picks: BANKINDIA (Best list): the paper trade is down 3.0% at 12:25.",
+   "text": "NSE Picks - BANKINDIA (Best list): the paper trade is down 3.0% at 12:25."
+  },
+  {
+   "id": "move:Swing:BANKINDIA:down@2026-12-16",
+   "ts": 1797404156,
+   "title": "NSE Picks: BANKINDIA (Swing list): the paper trade is down 3.0% at 12:25.",
+   "text": "NSE Picks - BANKINDIA (Swing list): the paper trade is down 3.0% at 12:25."
+  },
+  {
+   "id": "move:Swing:NH:down@2026-12-16",
+   "ts": 1797404156,
+   "title": "NSE Picks: NH (Swing list): the paper trade is down 3.4% at 12:25.",
+   "text": "NSE Picks - NH (Swing list): the paper trade is down 3.4% at 12:25."
   }
  ]
 }
