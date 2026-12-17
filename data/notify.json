@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:SRF:down@2026-12-16",
-   "ts": 1797403263,
-   "title": "NSE Picks: SRF (Swing list): the paper trade is down 3.5% at 12:10.",
-   "text": "NSE Picks - SRF (Swing list): the paper trade is down 3.5% at 12:10."
-  },
-  {
    "id": "move:Best:BANKINDIA:down@2026-12-16",
    "ts": 1797404156,
    "title": "NSE Picks: BANKINDIA (Best list): the paper trade is down 3.0% at 12:25.",
@@ -179,6 +173,12 @@
    "ts": 1797482477,
    "title": "NSE Picks: COROMANDEL (Swing list): the paper trade is up 4.1% at 10:10.",
    "text": "NSE Picks - COROMANDEL (Swing list): the paper trade is up 4.1% at 10:10."
+  },
+  {
+   "id": "move:Swing:COFORGE:up@2026-12-17",
+   "ts": 1797492353,
+   "title": "NSE Picks: COFORGE (Swing list): the paper trade is up 3.1% at 12:55.",
+   "text": "NSE Picks - COFORGE (Swing list): the paper trade is up 3.1% at 12:55."
   }
  ]
 }
