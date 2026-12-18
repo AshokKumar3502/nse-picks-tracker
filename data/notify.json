@@ -1,18 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Best:COHANCE:down@2026-12-17",
-   "ts": 1797480675,
-   "title": "NSE Picks: COHANCE (Best list): the paper trade is down 3.6% at 09:40.",
-   "text": "NSE Picks - COHANCE (Best list): the paper trade is down 3.6% at 09:40."
-  },
-  {
-   "id": "move:Swing:COHANCE:down@2026-12-17",
-   "ts": 1797480675,
-   "title": "NSE Picks: COHANCE (Swing list): the paper trade is down 3.6% at 09:40.",
-   "text": "NSE Picks - COHANCE (Swing list): the paper trade is down 3.6% at 09:40."
-  },
-  {
    "id": "move:Swing:NH:down@2026-12-17",
    "ts": 1797480675,
    "title": "NSE Picks: NH (Swing list): the paper trade is down 3.7% at 09:40.",
@@ -179,6 +167,18 @@
    "ts": 1797570666,
    "title": "NSE Picks: SRF (Swing list): the paper trade is down 3.1% at 10:40.",
    "text": "NSE Picks - SRF (Swing list): the paper trade is down 3.1% at 10:40."
+  },
+  {
+   "id": "move:Swing:POLICYBZR:down@2026-12-18",
+   "ts": 1797571564,
+   "title": "NSE Picks: POLICYBZR (Swing list): the paper trade is down 3.0% at 10:55.",
+   "text": "NSE Picks - POLICYBZR (Swing list): the paper trade is down 3.0% at 10:55."
+  },
+  {
+   "id": "move:Swing:COFORGE:up@2026-12-18",
+   "ts": 1797571564,
+   "title": "NSE Picks: COFORGE (Swing list): the paper trade is up 3.0% at 10:55.",
+   "text": "NSE Picks - COFORGE (Swing list): the paper trade is up 3.0% at 10:55."
   }
  ]
 }
