@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:COROMANDEL:up@2026-12-17",
-   "ts": 1797482477,
-   "title": "NSE Picks: COROMANDEL (Swing list): the paper trade is up 4.1% at 10:10.",
-   "text": "NSE Picks - COROMANDEL (Swing list): the paper trade is up 4.1% at 10:10."
-  },
-  {
    "id": "move:Swing:COFORGE:up@2026-12-17",
    "ts": 1797492353,
    "title": "NSE Picks: COFORGE (Swing list): the paper trade is up 3.1% at 12:55.",
@@ -179,6 +173,12 @@
    "ts": 1797589616,
    "title": "NSE Picks: today's intraday paper result: -Rs 2,031 on 1 trades after charges.",
    "text": "Best BSE -Rs 2,031, worst BSE -Rs 2,031.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
+  },
+  {
+   "id": "evening@2026-12-18",
+   "ts": 1797601569,
+   "title": "NSE Picks: for tomorrow (made 07:16 PM)",
+   "text": "Market: \u2713 NIFTY neutral \u00b7 FIIs mixed\n\u2b50 Top pick swing (10 days):\n  RUBICON \u00b7 ! Healthcare (8 open) \u00b7 \u2713 2/4 won, worst -Rs 530\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: +Rs 16,844 on 24 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-22: NIFTY weekly option expiry."
   }
  ]
 }
