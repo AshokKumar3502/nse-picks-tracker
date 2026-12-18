@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:ASAHIINDIA:down@2026-12-17",
-   "ts": 1797481563,
-   "title": "NSE Picks: ASAHIINDIA (Swing list): the paper trade is down 3.4% at 09:55.",
-   "text": "NSE Picks - ASAHIINDIA (Swing list): the paper trade is down 3.4% at 09:55."
-  },
-  {
    "id": "move:Swing:COROMANDEL:up@2026-12-17",
    "ts": 1797482477,
    "title": "NSE Picks: COROMANDEL (Swing list): the paper trade is up 4.1% at 10:10.",
@@ -179,6 +173,12 @@
    "ts": 1797586880,
    "title": "NSE Picks: BOSCHLTD (Swing list): the paper trade is up 3.1% at 15:10.",
    "text": "NSE Picks - BOSCHLTD (Swing list): the paper trade is up 3.1% at 15:10."
+  },
+  {
+   "id": "result@2026-12-18",
+   "ts": 1797589616,
+   "title": "NSE Picks: today's intraday paper result: -Rs 2,031 on 1 trades after charges.",
+   "text": "Best BSE -Rs 2,031, worst BSE -Rs 2,031.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
   }
  ]
 }
