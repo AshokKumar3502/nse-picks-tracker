@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:NH:down@2026-12-17",
-   "ts": 1797480675,
-   "title": "NSE Picks: NH (Swing list): the paper trade is down 3.7% at 09:40.",
-   "text": "NSE Picks - NH (Swing list): the paper trade is down 3.7% at 09:40."
-  },
-  {
    "id": "move:Swing:ASAHIINDIA:down@2026-12-17",
    "ts": 1797481563,
    "title": "NSE Picks: ASAHIINDIA (Swing list): the paper trade is down 3.4% at 09:55.",
@@ -179,6 +173,12 @@
    "ts": 1797571564,
    "title": "NSE Picks: COFORGE (Swing list): the paper trade is up 3.0% at 10:55.",
    "text": "NSE Picks - COFORGE (Swing list): the paper trade is up 3.0% at 10:55."
+  },
+  {
+   "id": "move:Swing:BOSCHLTD:up@2026-12-18",
+   "ts": 1797586880,
+   "title": "NSE Picks: BOSCHLTD (Swing list): the paper trade is up 3.1% at 15:10.",
+   "text": "NSE Picks - BOSCHLTD (Swing list): the paper trade is up 3.1% at 15:10."
   }
  ]
 }
