@@ -1,30 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:WOCKPHARMA:down@2026-12-17",
-   "ts": 1797479788,
-   "title": "NSE Picks: WOCKPHARMA (Swing list): the paper trade is down 4.8% at 09:25.",
-   "text": "NSE Picks - WOCKPHARMA (Swing list): the paper trade is down 4.8% at 09:25."
-  },
-  {
-   "id": "move:Swing:MAXHEALTH:up@2026-12-17",
-   "ts": 1797479788,
-   "title": "NSE Picks: MAXHEALTH (Swing list): the paper trade is up 3.9% at 09:25.",
-   "text": "NSE Picks - MAXHEALTH (Swing list): the paper trade is up 3.9% at 09:25."
-  },
-  {
-   "id": "move:Swing:RUBICON:up@2026-12-17",
-   "ts": 1797479788,
-   "title": "NSE Picks: RUBICON (Swing list): the paper trade is up 5.7% at 09:25.",
-   "text": "NSE Picks - RUBICON (Swing list): the paper trade is up 5.7% at 09:25."
-  },
-  {
-   "id": "move:Swing:VIJAYA:down@2026-12-17",
-   "ts": 1797479788,
-   "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 3.1% at 09:25.",
-   "text": "NSE Picks - VIJAYA (Swing list): the paper trade is down 3.1% at 09:25."
-  },
-  {
    "id": "move:Best:LAURUSLABS:down@2026-12-17",
    "ts": 1797479788,
    "title": "NSE Picks: LAURUSLABS (Best list): the paper trade is down 3.7% at 09:25.",
@@ -179,6 +155,30 @@
    "ts": 1797566198,
    "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 3.3% at 09:25.",
    "text": "NSE Picks - VIJAYA (Swing list): the paper trade is down 3.3% at 09:25."
+  },
+  {
+   "id": "move:Best:FORCEMOT:up@2026-12-18",
+   "ts": 1797567968,
+   "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 3.1% at 09:55.",
+   "text": "NSE Picks - FORCEMOT (Best list): the paper trade is up 3.1% at 09:55."
+  },
+  {
+   "id": "move:Swing:FORCEMOT:up@2026-12-18",
+   "ts": 1797567968,
+   "title": "NSE Picks: FORCEMOT (Swing list): the paper trade is up 3.1% at 09:55.",
+   "text": "NSE Picks - FORCEMOT (Swing list): the paper trade is up 3.1% at 09:55."
+  },
+  {
+   "id": "move:Best:BBOX:up@2026-12-18",
+   "ts": 1797567968,
+   "title": "NSE Picks: BBOX (Best list): the paper trade is up 3.6% at 09:55.",
+   "text": "NSE Picks - BBOX (Best list): the paper trade is up 3.6% at 09:55."
+  },
+  {
+   "id": "move:Swing:BBOX:up@2026-12-18",
+   "ts": 1797567968,
+   "title": "NSE Picks: BBOX (Swing list): the paper trade is up 3.6% at 09:55.",
+   "text": "NSE Picks - BBOX (Swing list): the paper trade is up 3.6% at 09:55."
   }
  ]
 }
