@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Best:FORCEMOT:up@2026-12-18",
-   "ts": 1797567968,
-   "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 3.1% at 09:55.",
-   "text": "NSE Picks - FORCEMOT (Best list): the paper trade is up 3.1% at 09:55."
-  },
-  {
    "id": "move:Swing:FORCEMOT:up@2026-12-18",
    "ts": 1797567968,
    "title": "NSE Picks: FORCEMOT (Swing list): the paper trade is up 3.1% at 09:55.",
@@ -179,6 +173,12 @@
    "ts": 1797848811,
    "title": "NSE Picks: today's intraday paper result: +Rs 423 on 1 trades after charges.",
    "text": "Best HAL +Rs 423, worst HAL +Rs 423.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
+  },
+  {
+   "id": "evening@2026-12-21",
+   "ts": 1797860764,
+   "title": "NSE Picks: for tomorrow (made 07:16 PM)",
+   "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  CYIENT \u00b7 ! Information Technology (3 open) \u00b7 \u2713 5/6 won, worst -Rs 335\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: -Rs 15,802 on 19 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-22: NIFTY weekly option expiry."
   }
  ]
 }
