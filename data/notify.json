@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:VIJAYA:down@2026-12-18",
-   "ts": 1797566198,
-   "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 3.3% at 09:25.",
-   "text": "NSE Picks - VIJAYA (Swing list): the paper trade is down 3.3% at 09:25."
-  },
-  {
    "id": "move:Best:FORCEMOT:up@2026-12-18",
    "ts": 1797567968,
    "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 3.1% at 09:55.",
@@ -179,6 +173,12 @@
    "ts": 1797826284,
    "title": "NSE Picks: RUBICON (Best list): the paper trade is down 4.0% at 09:40.",
    "text": "NSE Picks - RUBICON (Best list): the paper trade is down 4.0% at 09:40."
+  },
+  {
+   "id": "result@2026-12-21",
+   "ts": 1797848811,
+   "title": "NSE Picks: today's intraday paper result: +Rs 423 on 1 trades after charges.",
+   "text": "Best HAL +Rs 423, worst HAL +Rs 423.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
   }
  ]
 }
