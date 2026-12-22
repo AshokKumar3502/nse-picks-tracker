@@ -1,96 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:FORCEMOT:up@2026-12-18",
-   "ts": 1797567968,
-   "title": "NSE Picks: FORCEMOT (Swing list): the paper trade is up 3.1% at 09:55.",
-   "text": "NSE Picks - FORCEMOT (Swing list): the paper trade is up 3.1% at 09:55."
-  },
-  {
-   "id": "move:Best:BBOX:up@2026-12-18",
-   "ts": 1797567968,
-   "title": "NSE Picks: BBOX (Best list): the paper trade is up 3.6% at 09:55.",
-   "text": "NSE Picks - BBOX (Best list): the paper trade is up 3.6% at 09:55."
-  },
-  {
-   "id": "move:Swing:BBOX:up@2026-12-18",
-   "ts": 1797567968,
-   "title": "NSE Picks: BBOX (Swing list): the paper trade is up 3.6% at 09:55.",
-   "text": "NSE Picks - BBOX (Swing list): the paper trade is up 3.6% at 09:55."
-  },
-  {
-   "id": "move:Best:LAURUSLABS:down@2026-12-18",
-   "ts": 1797568876,
-   "title": "NSE Picks: LAURUSLABS (Best list): the paper trade is down 3.2% at 10:10.",
-   "text": "NSE Picks - LAURUSLABS (Best list): the paper trade is down 3.2% at 10:10."
-  },
-  {
-   "id": "move:Swing:SRF:down@2026-12-18",
-   "ts": 1797570666,
-   "title": "NSE Picks: SRF (Swing list): the paper trade is down 3.1% at 10:40.",
-   "text": "NSE Picks - SRF (Swing list): the paper trade is down 3.1% at 10:40."
-  },
-  {
-   "id": "move:Swing:POLICYBZR:down@2026-12-18",
-   "ts": 1797571564,
-   "title": "NSE Picks: POLICYBZR (Swing list): the paper trade is down 3.0% at 10:55.",
-   "text": "NSE Picks - POLICYBZR (Swing list): the paper trade is down 3.0% at 10:55."
-  },
-  {
-   "id": "move:Swing:COFORGE:up@2026-12-18",
-   "ts": 1797571564,
-   "title": "NSE Picks: COFORGE (Swing list): the paper trade is up 3.0% at 10:55.",
-   "text": "NSE Picks - COFORGE (Swing list): the paper trade is up 3.0% at 10:55."
-  },
-  {
-   "id": "move:Swing:BOSCHLTD:up@2026-12-18",
-   "ts": 1797586880,
-   "title": "NSE Picks: BOSCHLTD (Swing list): the paper trade is up 3.1% at 15:10.",
-   "text": "NSE Picks - BOSCHLTD (Swing list): the paper trade is up 3.1% at 15:10."
-  },
-  {
-   "id": "result@2026-12-18",
-   "ts": 1797589616,
-   "title": "NSE Picks: today's intraday paper result: -Rs 2,031 on 1 trades after charges.",
-   "text": "Best BSE -Rs 2,031, worst BSE -Rs 2,031.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
-  },
-  {
-   "id": "evening@2026-12-18",
-   "ts": 1797601569,
-   "title": "NSE Picks: for tomorrow (made 07:16 PM)",
-   "text": "Market: \u2713 NIFTY neutral \u00b7 FIIs mixed\n\u2b50 Top pick swing (10 days):\n  RUBICON \u00b7 ! Healthcare (8 open) \u00b7 \u2713 2/4 won, worst -Rs 530\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: +Rs 16,844 on 24 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-22: NIFTY weekly option expiry."
-  },
-  {
-   "id": "fade@2026-12-21",
-   "ts": 1797825414,
-   "title": "NSE Picks: gap-up fade: 1 stock(s) opened 3%+ higher.",
-   "text": "\u2b50 Best short: HAL \u00b7 Capital Goods \u00b7 \u2713 8/14 won, worst -Rs 2,424\nPaper shorts, bought back at 3:15 PM."
-  },
-  {
-   "id": "move:Best:DEEPAKFERT:down@2026-12-21",
-   "ts": 1797825414,
-   "title": "NSE Picks: DEEPAKFERT (Best list): the paper trade is down 7.4% at 09:25.",
-   "text": "NSE Picks - DEEPAKFERT (Best list): the paper trade is down 7.4% at 09:25."
-  },
-  {
-   "id": "move:Swing:DEEPAKFERT:down@2026-12-21",
-   "ts": 1797825414,
-   "title": "NSE Picks: DEEPAKFERT (Swing list): the paper trade is down 7.4% at 09:25.",
-   "text": "NSE Picks - DEEPAKFERT (Swing list): the paper trade is down 7.4% at 09:25."
-  },
-  {
-   "id": "move:Swing:TATACHEM:down@2026-12-21",
-   "ts": 1797825414,
-   "title": "NSE Picks: TATACHEM (Swing list): the paper trade is down 5.1% at 09:25.",
-   "text": "NSE Picks - TATACHEM (Swing list): the paper trade is down 5.1% at 09:25."
-  },
-  {
-   "id": "move:Swing:COROMANDEL:up@2026-12-21",
-   "ts": 1797825414,
-   "title": "NSE Picks: COROMANDEL (Swing list): the paper trade is up 4.2% at 09:25.",
-   "text": "NSE Picks - COROMANDEL (Swing list): the paper trade is up 4.2% at 09:25."
-  },
-  {
    "id": "move:Best:FORCEMOT:up@2026-12-21",
    "ts": 1797825414,
    "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 4.2% at 09:25.",
@@ -179,6 +89,96 @@
    "ts": 1797860764,
    "title": "NSE Picks: for tomorrow (made 07:16 PM)",
    "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  CYIENT \u00b7 ! Information Technology (3 open) \u00b7 \u2713 5/6 won, worst -Rs 335\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: -Rs 15,802 on 19 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-22: NIFTY weekly option expiry."
+  },
+  {
+   "id": "fade@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: gap-up fade: 0 stock(s) opened 3%+ higher.",
+   "text": "Paper shorts, bought back at 3:15 PM."
+  },
+  {
+   "id": "move:Best:DEEPAKFERT:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: DEEPAKFERT (Best list): the paper trade is down 8.9% at 09:25.",
+   "text": "NSE Picks - DEEPAKFERT (Best list): the paper trade is down 8.9% at 09:25."
+  },
+  {
+   "id": "move:Swing:DEEPAKFERT:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: DEEPAKFERT (Swing list): the paper trade is down 8.9% at 09:25.",
+   "text": "NSE Picks - DEEPAKFERT (Swing list): the paper trade is down 8.9% at 09:25."
+  },
+  {
+   "id": "move:Swing:TATACHEM:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: TATACHEM (Swing list): the paper trade is down 7.6% at 09:25.",
+   "text": "NSE Picks - TATACHEM (Swing list): the paper trade is down 7.6% at 09:25."
+  },
+  {
+   "id": "move:Swing:SRF:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: SRF (Swing list): the paper trade is down 3.6% at 09:25.",
+   "text": "NSE Picks - SRF (Swing list): the paper trade is down 3.6% at 09:25."
+  },
+  {
+   "id": "move:Best:FORCEMOT:up@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 5.4% at 09:25.",
+   "text": "NSE Picks - FORCEMOT (Best list): the paper trade is up 5.4% at 09:25."
+  },
+  {
+   "id": "move:Swing:FORCEMOT:up@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: FORCEMOT (Swing list): the paper trade is up 5.4% at 09:25.",
+   "text": "NSE Picks - FORCEMOT (Swing list): the paper trade is up 5.4% at 09:25."
+  },
+  {
+   "id": "move:Swing:ASAHIINDIA:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: ASAHIINDIA (Swing list): the paper trade is down 4.5% at 09:25.",
+   "text": "NSE Picks - ASAHIINDIA (Swing list): the paper trade is down 4.5% at 09:25."
+  },
+  {
+   "id": "move:Swing:HCLTECH:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: HCLTECH (Swing list): the paper trade is down 7.5% at 09:25.",
+   "text": "NSE Picks - HCLTECH (Swing list): the paper trade is down 7.5% at 09:25."
+  },
+  {
+   "id": "move:Swing:COFORGE:up@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: COFORGE (Swing list): the paper trade is up 3.6% at 09:25.",
+   "text": "NSE Picks - COFORGE (Swing list): the paper trade is up 3.6% at 09:25."
+  },
+  {
+   "id": "move:Swing:RUBICON:up@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: RUBICON (Swing list): the paper trade is up 6.2% at 09:25.",
+   "text": "NSE Picks - RUBICON (Swing list): the paper trade is up 6.2% at 09:25."
+  },
+  {
+   "id": "move:Swing:MAXHEALTH:up@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: MAXHEALTH (Swing list): the paper trade is up 3.6% at 09:25.",
+   "text": "NSE Picks - MAXHEALTH (Swing list): the paper trade is up 3.6% at 09:25."
+  },
+  {
+   "id": "move:Swing:NH:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: NH (Swing list): the paper trade is down 6.5% at 09:25.",
+   "text": "NSE Picks - NH (Swing list): the paper trade is down 6.5% at 09:25."
+  },
+  {
+   "id": "move:Swing:VIJAYA:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 5.0% at 09:25.",
+   "text": "NSE Picks - VIJAYA (Swing list): the paper trade is down 5.0% at 09:25."
+  },
+  {
+   "id": "move:Best:RUBICON:down@2026-12-22",
+   "ts": 1797911824,
+   "title": "NSE Picks: RUBICON (Best list): the paper trade is down 3.9% at 09:25.",
+   "text": "NSE Picks - RUBICON (Best list): the paper trade is down 3.9% at 09:25."
   }
  ]
 }
