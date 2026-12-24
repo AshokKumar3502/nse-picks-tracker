@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:COFORGE:up@2026-12-23",
-   "ts": 1797998190,
-   "title": "NSE Picks: COFORGE (Swing list): the paper trade is up 4.3% at 09:25.",
-   "text": "NSE Picks - COFORGE (Swing list): the paper trade is up 4.3% at 09:25."
-  },
-  {
    "id": "move:Swing:RUBICON:up@2026-12-23",
    "ts": 1797998190,
    "title": "NSE Picks: RUBICON (Swing list): the paper trade is up 5.9% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798084610,
    "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 4.4% at 09:25.",
    "text": "NSE Picks - FORCEMOT (Best list): the paper trade is up 4.4% at 09:25."
+  },
+  {
+   "id": "move:Swing:CRAFTSMAN:up@2026-12-24",
+   "ts": 1798085493,
+   "title": "NSE Picks: CRAFTSMAN (Swing list): the paper trade is up 3.4% at 09:40.",
+   "text": "NSE Picks - CRAFTSMAN (Swing list): the paper trade is up 3.4% at 09:40."
   }
  ]
 }
