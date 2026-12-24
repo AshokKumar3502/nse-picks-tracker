@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:NH:down@2026-12-23",
-   "ts": 1797998190,
-   "title": "NSE Picks: NH (Swing list): the paper trade is down 7.2% at 09:25.",
-   "text": "NSE Picks - NH (Swing list): the paper trade is down 7.2% at 09:25."
-  },
-  {
    "id": "move:Swing:VIJAYA:down@2026-12-23",
    "ts": 1797998190,
    "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 3.2% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798092696,
    "title": "NSE Picks: RUBICON (Best list): the paper trade is down 4.2% at 11:40.",
    "text": "NSE Picks - RUBICON (Best list): the paper trade is down 4.2% at 11:40."
+  },
+  {
+   "id": "evening@2026-12-24",
+   "ts": 1798119982,
+   "title": "NSE Picks: for tomorrow (made 07:16 PM)",
+   "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  MTARTECH \u00b7 Capital Goods \u00b7 \u2713 3/6 won, worst -Rs 4,800\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: -Rs 4,156 on 10 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-29: NIFTY monthly option expiry."
   }
  ]
 }
