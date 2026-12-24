@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:MAXHEALTH:up@2026-12-23",
-   "ts": 1797998190,
-   "title": "NSE Picks: MAXHEALTH (Swing list): the paper trade is up 3.6% at 09:25.",
-   "text": "NSE Picks - MAXHEALTH (Swing list): the paper trade is up 3.6% at 09:25."
-  },
-  {
    "id": "move:Swing:NH:down@2026-12-23",
    "ts": 1797998190,
    "title": "NSE Picks: NH (Swing list): the paper trade is down 7.2% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798089080,
    "title": "NSE Picks: LAURUSLABS (Best list): the paper trade is up 3.0% at 10:40.",
    "text": "NSE Picks - LAURUSLABS (Best list): the paper trade is up 3.0% at 10:40."
+  },
+  {
+   "id": "move:Best:RUBICON:down@2026-12-24",
+   "ts": 1798092696,
+   "title": "NSE Picks: RUBICON (Best list): the paper trade is down 4.2% at 11:40.",
+   "text": "NSE Picks - RUBICON (Best list): the paper trade is down 4.2% at 11:40."
   }
  ]
 }
