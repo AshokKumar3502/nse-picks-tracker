@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Best:DEEPAKFERT:down@2026-12-24",
-   "ts": 1798084610,
-   "title": "NSE Picks: DEEPAKFERT (Best list): the paper trade is down 11.4% at 09:25.",
-   "text": "NSE Picks - DEEPAKFERT (Best list): the paper trade is down 11.4% at 09:25."
-  },
-  {
    "id": "move:Swing:DEEPAKFERT:down@2026-12-24",
    "ts": 1798084610,
    "title": "NSE Picks: DEEPAKFERT (Swing list): the paper trade is down 11.4% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798435564,
    "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 3.4% at 10:55.",
    "text": "NSE Picks - FORCEMOT (Best list): the paper trade is up 3.4% at 10:55."
+  },
+  {
+   "id": "result@2026-12-28",
+   "ts": 1798453617,
+   "title": "NSE Picks: today's intraday paper result: -Rs 2,297 on 1 trades after charges.",
+   "text": "Best YESBANK -Rs 2,297, worst YESBANK -Rs 2,297.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
   }
  ]
 }
