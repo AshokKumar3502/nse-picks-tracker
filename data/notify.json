@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "evening@2026-12-23",
-   "ts": 1798033558,
-   "title": "NSE Picks: for tomorrow (made 07:15 PM)",
-   "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  MTARTECH \u00b7 Capital Goods \u00b7 \u2713 3/6 won, worst -Rs 4,800\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: -Rs 49,286 on 19 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-29: NIFTY monthly option expiry."
-  },
-  {
    "id": "fade@2026-12-24",
    "ts": 1798084610,
    "title": "NSE Picks: gap-up fade: 0 stock(s) opened 3%+ higher.",
@@ -179,6 +173,12 @@
    "ts": 1798430219,
    "title": "NSE Picks: CYIENT (Best list): the paper trade is down 4.4% at 09:25.",
    "text": "NSE Picks - CYIENT (Best list): the paper trade is down 4.4% at 09:25."
+  },
+  {
+   "id": "move:Swing:VIJAYA:down@2026-12-28",
+   "ts": 1798433779,
+   "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 3.1% at 10:25.",
+   "text": "NSE Picks - VIJAYA (Swing list): the paper trade is down 3.1% at 10:25."
   }
  ]
 }
