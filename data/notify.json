@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Best:BBOX:down@2026-12-24",
-   "ts": 1798084610,
-   "title": "NSE Picks: BBOX (Best list): the paper trade is down 3.4% at 09:25.",
-   "text": "NSE Picks - BBOX (Best list): the paper trade is down 3.4% at 09:25."
-  },
-  {
    "id": "move:Swing:BBOX:down@2026-12-24",
    "ts": 1798084610,
    "title": "NSE Picks: BBOX (Swing list): the paper trade is down 3.4% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798538166,
    "title": "NSE Picks: MTARTECH (Best list): the paper trade is down 3.4% at 15:25.",
    "text": "NSE Picks - MTARTECH (Best list): the paper trade is down 3.4% at 15:25."
+  },
+  {
+   "id": "evening@2026-12-29",
+   "ts": 1798552069,
+   "title": "NSE Picks: for tomorrow (made 07:17 PM)",
+   "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  FORCEMOT \u00b7 Automobile \u00b7 \u2713 8/11 won, worst -Rs 1,545\n[10D] Swing desk:\n  FORCEMOT \u00b7 Automobile\n  POLYMED \u00b7 Healthcare\n  SAILIFE \u00b7 Healthcare\n  ENDURANCE \u00b7 Automobile\n  BELRISE \u00b7 Automobile\n[40D] Results jump:\n  none\nSwing desk today: +Rs 798 on 1 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2027-01-05: NIFTY weekly option expiry."
   }
  ]
 }
