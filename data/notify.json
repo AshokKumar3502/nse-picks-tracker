@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:NH:down@2026-12-24",
-   "ts": 1798084610,
-   "title": "NSE Picks: NH (Swing list): the paper trade is down 6.2% at 09:25.",
-   "text": "NSE Picks - NH (Swing list): the paper trade is down 6.2% at 09:25."
-  },
-  {
    "id": "move:Swing:VIJAYA:down@2026-12-24",
    "ts": 1798084610,
    "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 3.1% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798602987,
    "title": "NSE Picks: MTARTECH (Best list): the paper trade is down 5.1% at 09:25.",
    "text": "NSE Picks - MTARTECH (Best list): the paper trade is down 5.1% at 09:25."
+  },
+  {
+   "id": "move:Best:LAURUSLABS:down@2026-12-30",
+   "ts": 1798604773,
+   "title": "NSE Picks: LAURUSLABS (Best list): the paper trade is down 4.4% at 09:55.",
+   "text": "NSE Picks - LAURUSLABS (Best list): the paper trade is down 4.4% at 09:55."
   }
  ]
 }
