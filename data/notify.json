@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:VIJAYA:down@2026-12-24",
-   "ts": 1798084610,
-   "title": "NSE Picks: VIJAYA (Swing list): the paper trade is down 3.1% at 09:25.",
-   "text": "NSE Picks - VIJAYA (Swing list): the paper trade is down 3.1% at 09:25."
-  },
-  {
    "id": "move:Best:FORCEMOT:up@2026-12-24",
    "ts": 1798084610,
    "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 4.4% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798604773,
    "title": "NSE Picks: LAURUSLABS (Best list): the paper trade is down 4.4% at 09:55.",
    "text": "NSE Picks - LAURUSLABS (Best list): the paper trade is down 4.4% at 09:55."
+  },
+  {
+   "id": "evening@2026-12-30",
+   "ts": 1798638434,
+   "title": "NSE Picks: for tomorrow (made 07:17 PM)",
+   "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  FORCEMOT \u00b7 Automobile (2 open) \u00b7 \u2713 8/11 won, worst -Rs 1,545\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: -Rs 3,217 on 4 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2027-01-05: NIFTY weekly option expiry."
   }
  ]
 }
