@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:COHANCE:up@2026-12-28",
-   "ts": 1798430219,
-   "title": "NSE Picks: COHANCE (Swing list): the paper trade is up 4.8% at 09:25.",
-   "text": "NSE Picks - COHANCE (Swing list): the paper trade is up 4.8% at 09:25."
-  },
-  {
    "id": "move:Swing:NH:down@2026-12-28",
    "ts": 1798430219,
    "title": "NSE Picks: NH (Swing list): the paper trade is down 8.7% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798692965,
    "title": "NSE Picks: POLYMED (Swing list): the paper trade is down 3.0% at 10:25.",
    "text": "NSE Picks - POLYMED (Swing list): the paper trade is down 3.0% at 10:25."
+  },
+  {
+   "id": "result@2026-12-31",
+   "ts": 1798712824,
+   "title": "NSE Picks: today's intraday paper result: -Rs 240 on 2 trades after charges.",
+   "text": "Best POLYCAB +Rs 166, worst KEI -Rs 407.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
   }
  ]
 }
