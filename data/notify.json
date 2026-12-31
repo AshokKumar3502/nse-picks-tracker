@@ -1,36 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Best:FORCEMOT:up@2026-12-24",
-   "ts": 1798084610,
-   "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 4.4% at 09:25.",
-   "text": "NSE Picks - FORCEMOT (Best list): the paper trade is up 4.4% at 09:25."
-  },
-  {
-   "id": "move:Swing:CRAFTSMAN:up@2026-12-24",
-   "ts": 1798085493,
-   "title": "NSE Picks: CRAFTSMAN (Swing list): the paper trade is up 3.4% at 09:40.",
-   "text": "NSE Picks - CRAFTSMAN (Swing list): the paper trade is up 3.4% at 09:40."
-  },
-  {
-   "id": "move:Best:LAURUSLABS:up@2026-12-24",
-   "ts": 1798089080,
-   "title": "NSE Picks: LAURUSLABS (Best list): the paper trade is up 3.0% at 10:40.",
-   "text": "NSE Picks - LAURUSLABS (Best list): the paper trade is up 3.0% at 10:40."
-  },
-  {
-   "id": "move:Best:RUBICON:down@2026-12-24",
-   "ts": 1798092696,
-   "title": "NSE Picks: RUBICON (Best list): the paper trade is down 4.2% at 11:40.",
-   "text": "NSE Picks - RUBICON (Best list): the paper trade is down 4.2% at 11:40."
-  },
-  {
-   "id": "evening@2026-12-24",
-   "ts": 1798119982,
-   "title": "NSE Picks: for tomorrow (made 07:16 PM)",
-   "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  MTARTECH \u00b7 Capital Goods \u00b7 \u2713 3/6 won, worst -Rs 4,800\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: -Rs 4,156 on 10 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2026-12-29: NIFTY monthly option expiry."
-  },
-  {
    "id": "fade@2026-12-28",
    "ts": 1798430219,
    "title": "NSE Picks: gap-up fade: 1 stock(s) opened 3%+ higher.",
@@ -179,6 +149,36 @@
    "ts": 1798638434,
    "title": "NSE Picks: for tomorrow (made 07:17 PM)",
    "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  FORCEMOT \u00b7 Automobile (2 open) \u00b7 \u2713 8/11 won, worst -Rs 1,545\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: -Rs 3,217 on 4 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2027-01-05: NIFTY weekly option expiry."
+  },
+  {
+   "id": "fade@2026-12-31",
+   "ts": 1798689399,
+   "title": "NSE Picks: gap-up fade: 2 stock(s) opened 3%+ higher.",
+   "text": "\u2b50 Best short: POLYCAB \u00b7 Capital Goods \u00b7 \u2713 1/2 won, worst -Rs 220\n  also: KEI \u00b7 Capital Goods \u00b7 \u2713 1/2 won, worst -Rs 1,835\nPaper shorts, bought back at 3:15 PM."
+  },
+  {
+   "id": "move:Best:RUBICON:down@2026-12-31",
+   "ts": 1798689399,
+   "title": "NSE Picks: RUBICON (Best list): the paper trade is down 3.0% at 09:25.",
+   "text": "NSE Picks - RUBICON (Best list): the paper trade is down 3.0% at 09:25."
+  },
+  {
+   "id": "move:Best:CYIENT:down@2026-12-31",
+   "ts": 1798689399,
+   "title": "NSE Picks: CYIENT (Best list): the paper trade is down 4.2% at 09:25.",
+   "text": "NSE Picks - CYIENT (Best list): the paper trade is down 4.2% at 09:25."
+  },
+  {
+   "id": "move:Best:MTARTECH:down@2026-12-31",
+   "ts": 1798689399,
+   "title": "NSE Picks: MTARTECH (Best list): the paper trade is down 4.8% at 09:25.",
+   "text": "NSE Picks - MTARTECH (Best list): the paper trade is down 4.8% at 09:25."
+  },
+  {
+   "id": "move:Swing:BELRISE:down@2026-12-31",
+   "ts": 1798689399,
+   "title": "NSE Picks: BELRISE (Swing list): the paper trade is down 4.4% at 09:25.",
+   "text": "NSE Picks - BELRISE (Swing list): the paper trade is down 4.4% at 09:25."
   }
  ]
 }
