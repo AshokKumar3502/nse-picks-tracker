@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Best:COHANCE:up@2026-12-28",
-   "ts": 1798430219,
-   "title": "NSE Picks: COHANCE (Best list): the paper trade is up 4.8% at 09:25.",
-   "text": "NSE Picks - COHANCE (Best list): the paper trade is up 4.8% at 09:25."
-  },
-  {
    "id": "move:Swing:COHANCE:up@2026-12-28",
    "ts": 1798430219,
    "title": "NSE Picks: COHANCE (Swing list): the paper trade is up 4.8% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798692092,
    "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 3.3% at 10:10.",
    "text": "NSE Picks - FORCEMOT (Best list): the paper trade is up 3.3% at 10:10."
+  },
+  {
+   "id": "move:Swing:POLYMED:down@2026-12-31",
+   "ts": 1798692965,
+   "title": "NSE Picks: POLYMED (Swing list): the paper trade is down 3.0% at 10:25.",
+   "text": "NSE Picks - POLYMED (Swing list): the paper trade is down 3.0% at 10:25."
   }
  ]
 }
