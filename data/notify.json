@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Swing:NH:down@2026-12-28",
-   "ts": 1798430219,
-   "title": "NSE Picks: NH (Swing list): the paper trade is down 8.7% at 09:25.",
-   "text": "NSE Picks - NH (Swing list): the paper trade is down 8.7% at 09:25."
-  },
-  {
    "id": "move:Best:RUBICON:down@2026-12-28",
    "ts": 1798430219,
    "title": "NSE Picks: RUBICON (Best list): the paper trade is down 4.0% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798712824,
    "title": "NSE Picks: today's intraday paper result: -Rs 240 on 2 trades after charges.",
    "text": "Best POLYCAB +Rs 166, worst KEI -Rs 407.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/"
+  },
+  {
+   "id": "evening@2026-12-31",
+   "ts": 1798724765,
+   "title": "NSE Picks: for tomorrow (made 07:16 PM)",
+   "text": "Market: \u2713 NIFTY neutral \u00b7 ! FIIs selling\n\u2b50 Top pick swing (10 days):\n  none\n[10D] Swing desk:\n  none\n[40D] Results jump:\n  none\nSwing desk today: +Rs 3,333 on 5 trades.\nPaper buys at 9:20 tomorrow. Not predictions, not advice.\nhttps://ashokkumar3502.github.io/nse-picks-tracker/\nComing up 2027-01-05: NIFTY weekly option expiry."
   }
  ]
 }
