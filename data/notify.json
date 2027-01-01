@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Best:FORCEMOT:up@2026-12-29",
-   "ts": 1798516591,
-   "title": "NSE Picks: FORCEMOT (Best list): the paper trade is up 4.2% at 09:25.",
-   "text": "NSE Picks - FORCEMOT (Best list): the paper trade is up 4.2% at 09:25."
-  },
-  {
    "id": "move:Best:RUBICON:down@2026-12-29",
    "ts": 1798516591,
    "title": "NSE Picks: RUBICON (Best list): the paper trade is down 3.7% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798776684,
    "title": "NSE Picks: ENDURANCE (Swing list): the paper trade is up 3.2% at 09:40.",
    "text": "NSE Picks - ENDURANCE (Swing list): the paper trade is up 3.2% at 09:40."
+  },
+  {
+   "id": "move:Swing:BELRISE:down@2027-01-01",
+   "ts": 1798779385,
+   "title": "NSE Picks: BELRISE (Swing list): the paper trade is down 3.2% at 10:25.",
+   "text": "NSE Picks - BELRISE (Swing list): the paper trade is down 3.2% at 10:25."
   }
  ]
 }
