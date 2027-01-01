@@ -1,12 +1,6 @@
 {
  "messages": [
   {
-   "id": "move:Best:RUBICON:down@2026-12-29",
-   "ts": 1798516591,
-   "title": "NSE Picks: RUBICON (Best list): the paper trade is down 3.7% at 09:25.",
-   "text": "NSE Picks - RUBICON (Best list): the paper trade is down 3.7% at 09:25."
-  },
-  {
    "id": "move:Best:CYIENT:down@2026-12-29",
    "ts": 1798516591,
    "title": "NSE Picks: CYIENT (Best list): the paper trade is down 6.8% at 09:25.",
@@ -179,6 +173,12 @@
    "ts": 1798779385,
    "title": "NSE Picks: BELRISE (Swing list): the paper trade is down 3.2% at 10:25.",
    "text": "NSE Picks - BELRISE (Swing list): the paper trade is down 3.2% at 10:25."
+  },
+  {
+   "id": "move:Swing:SAILIFE:down@2027-01-01",
+   "ts": 1798785688,
+   "title": "NSE Picks: SAILIFE (Swing list): the paper trade is down 3.5% at 12:10.",
+   "text": "NSE Picks - SAILIFE (Swing list): the paper trade is down 3.5% at 12:10."
   }
  ]
 }
